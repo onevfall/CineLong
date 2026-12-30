@@ -1,0 +1,835 @@
+{
+  "case_id": "original_v1_005",
+  "video_id": 920005,
+  "domain": "sports_fitness",
+  "premise": "Over three late-summer days at an empty mountain training base, a head coach tests three athletes, prepares his own ridge-loop run with a physiotherapist while they follow solo plans, and brings them back for re-tests on day three.",
+  "n_chunks": 30,
+  "style_sentence": "The video is realistic, in crisp natural color with cool mountain air and clean contrast.",
+  "subjects": [
+    {
+      "k": 1,
+      "definition": "A middle-aged man with medium brown skin, short graying curls and a clean-shaven face, wearing a plain teal zip-up jacket and charcoal running tights.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": false
+    },
+    {
+      "k": 2,
+      "definition": "An elderly man with a thick white mustache and weathered tan skin, wearing a faded olive fleece vest over a plain gray long-sleeve shirt.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 3,
+      "definition": "A young woman with a short dark-brown pixie cut and fair skin, wearing a plain lime-green running top and black running shorts.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 4,
+      "definition": "A young man with a shaved head, light brown skin and a short black beard, wearing a plain cobalt-blue sleeveless training top and gray shorts.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 5,
+      "definition": "An older woman with chin-length wavy gray hair, light olive skin and a black headband, wearing a plain coral-red T-shirt and khaki climbing trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 6,
+      "definition": "A middle-aged man with wavy shoulder-length brown hair, fair skin and rimless glasses, wearing a plain navy polo shirt and stone-gray track trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    }
+  ],
+  "locations": [
+    {
+      "scene": "A",
+      "canonical_sentence": "The scene takes place in a timber-floored lodge gym with wooden wall bars, stacked foam mats and a row of tall windows facing pines.",
+      "phrase": "timber-floored lodge gym",
+      "chunks": [
+        3,
+        9,
+        13,
+        15,
+        18,
+        21
+      ]
+    },
+    {
+      "scene": "B",
+      "canonical_sentence": "The scene takes place on a red cinder running track ringed by tall pines, with a low wooden bench and a small equipment shed beside the straight.",
+      "phrase": "red cinder running track",
+      "chunks": [
+        0,
+        2,
+        6,
+        10,
+        16,
+        19,
+        20,
+        22,
+        24,
+        27,
+        29
+      ]
+    },
+    {
+      "scene": "C",
+      "canonical_sentence": "The scene takes place inside a converted hay barn with a slanted plywood bouldering wall dotted with colored holds above thick blue crash pads.",
+      "phrase": "converted hay barn",
+      "chunks": [
+        7,
+        12,
+        17,
+        28
+      ]
+    },
+    {
+      "scene": "D",
+      "canonical_sentence": "The scene takes place on a wooden stretching deck built out over the edge of a green mountain lake, with rolled mats stacked in a crate.",
+      "phrase": "wooden stretching deck",
+      "chunks": [
+        4,
+        11,
+        25
+      ]
+    },
+    {
+      "scene": "E",
+      "canonical_sentence": "The scene takes place on a grassy ridge saddle between two rocky peaks, where a narrow dirt trail passes a waist-high stone cairn.",
+      "phrase": "grassy ridge saddle",
+      "chunks": [
+        5,
+        26
+      ]
+    },
+    {
+      "scene": "F",
+      "canonical_sentence": "The scene takes place in a stone-floored boot room with long wooden benches, wall hooks and a drying rack of trail shoes.",
+      "phrase": "stone-floored boot room",
+      "chunks": [
+        1,
+        8,
+        14,
+        23
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "scene": "B",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Tomorrow I'll bring up that crate of new climbing holds."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "You're joining day one of our three-day test camp."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 1,
+      "scene": "F",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        3,
+        5
+      ],
+      "speakers": [
+        1,
+        3,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Lift a foot, I want to see those soles."
+        },
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "I'm heading straight up to the high hut for two nights."
+        },
+        {
+          "shot": 3,
+          "speaker": 5,
+          "text": "I'll warm up on the outdoor rocks first."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 2,
+      "scene": "B",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        4
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 3,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "How high do you want this stack?"
+        },
+        {
+          "shot": 4,
+          "speaker": 1,
+          "text": "Land softer, these floorboards are older than I am."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 4,
+      "scene": "D",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        4
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 5,
+      "scene": "E",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        4
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 6,
+      "scene": "B",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "I've got two work shifts down in the valley."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Take this and skip every evening down there."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 7,
+      "scene": "C",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Smooth, keep those hips close to the wall."
+        },
+        {
+          "shot": 3,
+          "speaker": 5,
+          "text": "I'll train on my home wall until the re-test."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 8,
+      "scene": "F",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 6,
+          "text": "This table gets heavier every single season."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "On the final morning, I'll run the old ridge loop myself."
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "Then we start getting your legs ready tonight."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 9,
+      "scene": "A",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 10,
+      "scene": "B",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 11,
+      "scene": "D",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 6,
+          "text": "Breathe in as your arms rise, out as they sink."
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "Fix your eyes on one calm spot across the water."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 12,
+      "scene": "C",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        6
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "Fresh holds from my workshop, just like I promised."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Pass me the big purple one next."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "Expect me on the last afternoon to close the camp."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 13,
+      "scene": "A",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 14,
+      "scene": "F",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "Why does the ridge loop matter so much?"
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "It was the first route I ever coached on."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 15,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Start a long climb slower than feels right..."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "...so the top still feels runnable."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 16,
+      "scene": "B",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "The drizzle's easing, so let's run strides."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Good timing, I'm getting cold."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 17,
+      "scene": "C",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "So which of us is the athlete now?"
+        },
+        {
+          "shot": 4,
+          "speaker": 1,
+          "text": "Still me, but you do fall very politely."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 18,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 19,
+      "scene": "B",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 20,
+      "scene": "B",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Legs feel good. I'm ready for the ridge."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 21,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Honestly, my stomach hasn't been this jumpy in years."
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "Start slow, the first stretch is just warm-up."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 22,
+      "scene": "B",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 23,
+      "scene": "F",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "The loop circles the lake, then climbs over the ridge."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 24,
+      "scene": "B",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 25,
+      "scene": "D",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "Walk the steep part of the first climb, save your legs."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 26,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        3,
+        6
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "Coach, I spotted your teal jacket from the hut!"
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "You set the pace on this last rise."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 27,
+      "scene": "B",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        3,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 4,
+          "text": "Two shifts done, I'm ready now."
+        },
+        {
+          "shot": 5,
+          "speaker": 1,
+          "text": "You're quicker, I can see it from here!"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 28,
+      "scene": "C",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        4,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 5,
+          "text": "Let's find out if my home wall helped."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Same orange line as day one, no rush."
+        },
+        {
+          "shot": 4,
+          "speaker": 5,
+          "text": "That felt lighter than the first time."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 29,
+      "scene": "B",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "Camp is closed now. Thank you all for three good days."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Thank you for the base and those new holds."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    }
+  ]
+}

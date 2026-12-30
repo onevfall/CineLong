@@ -1,0 +1,899 @@
+{
+  "case_id": "original_v1_006",
+  "video_id": 920006,
+  "domain": "travel_vlog",
+  "premise": "Over three early-autumn days on a small island, a young vlogger staying at a stone guesthouse explores its net loft, cove and ridge, rides out a storm, and returns to the people she met to hang the season's mended nets.",
+  "n_chunks": 30,
+  "style_sentence": "The video is realistic, in brisk early-autumn color with granite-gray and rust tones and soft contrast.",
+  "subjects": [
+    {
+      "k": 1,
+      "definition": "A young woman with fair skin and long straight dark-brown hair, wearing a sage-green linen shirt, khaki cargo trousers and small silver stud earrings.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": false
+    },
+    {
+      "k": 2,
+      "definition": "An older man with a weathered ruddy face, a gray horseshoe mustache and a receding gray crew cut, wearing a rust-red fleece jacket and orange waterproof trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 3,
+      "definition": "An elderly woman with light olive skin, short wavy silver hair and dangling turquoise earrings, wearing a heather-purple cardigan over a gray wool dress.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 4,
+      "definition": "A tall middle-aged man with tan skin, cropped black hair and a short salt-and-pepper beard, wearing a faded denim shirt and white canvas trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 5,
+      "definition": "A young woman with light brown skin and a short curly black bob, wearing a paint-spattered lilac overshirt over a white T-shirt and green trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 6,
+      "definition": "A young man with light brown skin and long black hair in a low bun, wearing a charcoal-gray rain jacket over a striped blue shirt.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    }
+  ],
+  "locations": [
+    {
+      "scene": "A",
+      "canonical_sentence": "The scene takes place in a stone guesthouse kitchen with a long oak table, a green-tiled wood stove and a blue door to a walled yard.",
+      "phrase": "stone guesthouse kitchen",
+      "chunks": [
+        2,
+        6,
+        8,
+        13,
+        14,
+        16,
+        17,
+        18,
+        22,
+        25,
+        27
+      ]
+    },
+    {
+      "scene": "B",
+      "canonical_sentence": "The scene takes place on the open stern deck of a small motor launch with a long wooden tiller, two slatted benches and a white rail.",
+      "phrase": "small motor launch",
+      "chunks": [
+        0
+      ]
+    },
+    {
+      "scene": "C",
+      "canonical_sentence": "The scene takes place in an ochre-painted timber net loft with green netting heaped on a long mending bench and wooden drying poles outside the open doors.",
+      "phrase": "timber net loft",
+      "chunks": [
+        4,
+        5,
+        26
+      ]
+    },
+    {
+      "scene": "D",
+      "canonical_sentence": "The scene takes place in a pine-fringed cove with a pebble beach, an upturned rowing boat and a small stone boathouse.",
+      "phrase": "pine-fringed cove",
+      "chunks": [
+        9,
+        10,
+        11,
+        20
+      ]
+    },
+    {
+      "scene": "E",
+      "canonical_sentence": "The scene takes place on a quiet granite landing with worn stone steps down to the water, stacked wooden crates and small fishing boats moored alongside.",
+      "phrase": "granite landing",
+      "chunks": [
+        1,
+        3,
+        12,
+        15,
+        19,
+        23,
+        24,
+        29
+      ]
+    },
+    {
+      "scene": "F",
+      "canonical_sentence": "The scene takes place on a heather ridge path with a stone shepherd hut and a weathered bench facing the open sea.",
+      "phrase": "heather ridge path",
+      "chunks": [
+        7,
+        21,
+        28
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "scene": "B",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Good morning, we land on that rocky shore soon."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "Hardly a ripple this morning, it's a calm crossing."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 1,
+      "scene": "E",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Made it, and my legs still feel the swell."
+        },
+        {
+          "shot": 3,
+          "speaker": 3,
+          "text": "Welcome, let the cart do the climbing for you."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 2,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 3,
+          "text": "At noon I leave to visit family for two days."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "This key weighs more than my camera does."
+        },
+        {
+          "shot": 3,
+          "speaker": 3,
+          "text": "Keep the key with you when you go walking."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 3,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "I just met a fellow traveler, and she paints boats."
+        },
+        {
+          "shot": 3,
+          "speaker": 5,
+          "text": "Camping on the far side, I'll come back to finish."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 4,
+      "scene": "C",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 4,
+          "text": "A rock on the seabed did all of this."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "How many days does a tear like this take?"
+        },
+        {
+          "shot": 4,
+          "speaker": 4,
+          "text": "Two days, then come help me hang them on the poles."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 5,
+      "scene": "C",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "It smells of tar and sea wind in here."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 6,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 6,
+          "text": "Evening, I'm the caretaker from the village."
+        },
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "This stove sulks until the chimney warms up."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Will this wind last all night?"
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "It drops tonight, but tomorrow looks rough."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 7,
+      "scene": "F",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "See that dark bank? Storm's here by afternoon."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 8,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 9,
+      "scene": "D",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "An hour ago this sea was blue, and look now."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Does the boathouse door still lock?"
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "It sticks, but it shuts tight."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 10,
+      "scene": "D",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 11,
+      "scene": "D",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "We got in just before the worst of it."
+        },
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "More squalls will roll in before dark."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 12,
+      "scene": "E",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 13,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 14,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "My blues are winning, and you know it."
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "This green glows, yours just sit there."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 15,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 16,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 6,
+          "text": "Back by noon with my toolbox to fix this rattle."
+        },
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "Tonight I'll sleep at my own place in the village."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Thank you for the soup and the sea glass."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 17,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "Did that storm keep you awake last night?"
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "I slept in short bursts, it was so loud."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "The crossing runs again this afternoon."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Thanks, that's good to know."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 18,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 19,
+      "scene": "E",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Cove first, then up to the ridge while it's clear."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 20,
+      "scene": "D",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "The storm left a few gifts on this beach."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 21,
+      "scene": "F",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "From up here I can see far along the coast today."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 22,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 6,
+          "text": "Right at noon, and I brought the whole toolbox."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "That door argued with the storm all night."
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "Next storm, this door stays quiet, I promise."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 23,
+      "scene": "E",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "I learned to swim right off those steps."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 24,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5,
+        6
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "Same light as the first day, I finally caught it."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Those rusty reds on the hulls are exactly right."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 25,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        4,
+        6
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 4,
+          "text": "Ready to help me carry those nets?"
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Ready, both boots on and laced tight."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 26,
+      "scene": "C",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        4,
+        6
+      ],
+      "speakers": [
+        4,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "Lift your end a little higher, then over."
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "This net weighs far more than it looks."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 27,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        3,
+        6
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 3,
+          "text": "I'm home, so tell me everything about that storm!"
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "It was loud, wet and absolutely wonderful."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 28,
+      "scene": "F",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Thank you for showing me this place in every weather."
+        },
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "Come back in spring, the whole ridge turns green."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 29,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        3
+      ],
+      "speakers": [
+        1,
+        2,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Step aboard whenever you're ready, the engine's warm."
+        },
+        {
+          "shot": 3,
+          "speaker": 3,
+          "text": "Calm water all the way home."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Goodbye from the landing."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    }
+  ]
+}

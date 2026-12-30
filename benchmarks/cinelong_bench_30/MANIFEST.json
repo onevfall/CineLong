@@ -1,0 +1,41 @@
+{
+  "name": "cinelong_bench_30",
+  "version": "v2",
+  "license": "CC-BY-NC-SA-4.0",
+  "counts": {
+    "cases": 30,
+    "chunks": 300,
+    "chunks_per_case": 10,
+    "chunk_frames": 345,
+    "fps": 24,
+    "chunk_seconds": 14.375,
+    "shots": 928,
+    "dialogue_lines": 558,
+    "bgr_targets": 30,
+    "bgr_cases": 10,
+    "sbr_targets": 52,
+    "sbr_cases": 11
+  },
+  "files": {
+    "README.md": {
+      "sha256": "d1c320496a661df22e01793c695a341d0ba4ab9e947941da768b391136433314",
+      "bytes": 4192
+    },
+    "eval_manifest.json": {
+      "sha256": "aca607fec9a0ad64b8f87584dc6164d9e5994be2cf3cc734d6eb4f2c7c99d0cd",
+      "bytes": 1612918
+    },
+    "rollout_chunk_level.csv": {
+      "sha256": "01f59c1411bf2d04480aeec0f6ab4b9b88545d048460d0a2f98a75102cacd5e4",
+      "bytes": 609647
+    },
+    "targets/scene_return_targets.jsonl": {
+      "sha256": "1c75979bb559036c2e895f321de7a6dde4305044ce3621c22c61c167620165d5",
+      "bytes": 4641
+    },
+    "targets/subject_mem_pairs.jsonl": {
+      "sha256": "b556bc5f949f42106c788bbd3f3b2107cdb126ea1a98dff24b11ad8ea7fdd948",
+      "bytes": 12199
+    }
+  }
+}

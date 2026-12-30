@@ -1,0 +1,631 @@
+{
+  "case_id": "original_v1_009",
+  "video_id": 920009,
+  "domain": "drama",
+  "premise": "Over two late-autumn days, a middle-aged woman and her elderly father hand-harvest the olives of their terraced hillside grove and carry them to an old stone mill, helped by neighbors and family who come and go.",
+  "n_chunks": 20,
+  "style_sentence": "The video is realistic, in rich autumn color with gentle film grain and soft contrast.",
+  "subjects": [
+    {
+      "k": 1,
+      "definition": "A middle-aged woman with light tan skin, a sturdy build and thick black hair tied in a low knot, wearing a rust-red work shirt and dark green canvas trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": false
+    },
+    {
+      "k": 2,
+      "definition": "An elderly man with a wiry frame, deeply tanned skin, a bald crown and a white walrus mustache, wearing a faded blue work jacket over a gray waistcoat.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 3,
+      "definition": "A young man with a lanky build, ruddy fair skin, sandy-blond curls and a short beard, wearing a faded orange T-shirt and patched brown work trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 4,
+      "definition": "An older woman with a stout build, pale skin, short silver curls and round red-framed glasses, wearing a long white cotton apron over a navy dress.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 5,
+      "definition": "A young man with olive skin, a short black fade haircut and a thin goatee, wearing a plain burgundy zip-up jacket and black jeans.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 6,
+      "definition": "A middle-aged woman with dark brown skin and shoulder-length braids, wearing a turquoise linen shirt and white trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    }
+  ],
+  "locations": [
+    {
+      "scene": "A",
+      "canonical_sentence": "The scene takes place in a terraced hillside olive grove with old twisted trees, low stone terrace walls and a footpath between the rows.",
+      "phrase": "olive grove",
+      "chunks": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        7,
+        11,
+        12
+      ]
+    },
+    {
+      "scene": "B",
+      "canonical_sentence": "The scene takes place in a walled courtyard with a stone well, a lemon tree in a large pot and stacks of wooden crates beside a blue door.",
+      "phrase": "walled courtyard",
+      "chunks": [
+        1,
+        13,
+        17
+      ]
+    },
+    {
+      "scene": "C",
+      "canonical_sentence": "The scene takes place in a stone-floored kitchen with a wood-fired range, a long tiled table and strings of dried peppers on the wall.",
+      "phrase": "stone-floored kitchen",
+      "chunks": [
+        6,
+        10,
+        16
+      ]
+    },
+    {
+      "scene": "D",
+      "canonical_sentence": "The scene takes place inside an old stone olive mill with a pair of granite millstones, stacked woven mats and a heavy wooden press.",
+      "phrase": "olive mill",
+      "chunks": [
+        18,
+        19
+      ]
+    },
+    {
+      "scene": "E",
+      "canonical_sentence": "The scene takes place on a narrow dirt track winding down the hillside between dry stone walls and prickly pear cactus.",
+      "phrase": "dirt track",
+      "chunks": [
+        8,
+        14
+      ]
+    },
+    {
+      "scene": "F",
+      "canonical_sentence": "The scene takes place in a small stone storehouse with a vaulted ceiling, clay jars along the walls and a wooden ladder.",
+      "phrase": "stone storehouse",
+      "chunks": [
+        9,
+        15
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "scene": "A",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        5
+      ],
+      "speakers": [
+        2,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Purple right down to the pit. We start today."
+        },
+        {
+          "shot": 3,
+          "speaker": 5,
+          "text": "My shift finishes at noon. Keep some work for me."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 1,
+      "scene": "B",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        3
+      ],
+      "speakers": [
+        2,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "Six nets, all mended last winter. The poles are dry."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "Not one hole. You've earned some new oil."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 2,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Overlap the edges so nothing rolls through the gap."
+        },
+        {
+          "shot": 3,
+          "speaker": 3,
+          "text": "I'll come by the mill tomorrow evening to taste."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 3,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        6
+      ],
+      "speakers": [
+        2,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "Is that ladder older than you, uncle?"
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "It has held me up for forty harvests."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 4,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Are these ripe enough to press tomorrow?"
+        },
+        {
+          "shot": 4,
+          "speaker": 4,
+          "text": "Bring them to the mill tomorrow afternoon. I'll press them first."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 5,
+      "scene": "A",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        2,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 6,
+      "scene": "C",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 5,
+          "text": "Shift's over. Slide that crate my way."
+        },
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "I'm on the late shift tonight as well."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Then go upstairs and sleep this afternoon."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 7,
+      "scene": "A",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "These arms swing slower than they did last autumn."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 8,
+      "scene": "E",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 9,
+      "scene": "F",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Do you still want to do this next year?"
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "As long as you're the one up the ladder."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 10,
+      "scene": "C",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Your back needs a morning off. Stay here and rest."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "Fine, one slow morning. I'll come up later."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 11,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 12,
+      "scene": "A",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "That's enough sitting around for one old man."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "I knew you wouldn't last the morning."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 13,
+      "scene": "B",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 14,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 15,
+      "scene": "F",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 5,
+          "text": "Late shift turned into a double, but I feel fully awake."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Lift with your legs, these crates are packed full."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 16,
+      "scene": "C",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2,
+        5
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Before carts, a mule hauled every crate down."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "That mule gets bigger every single year."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 17,
+      "scene": "B",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5,
+        6
+      ],
+      "speakers": [
+        5,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 6,
+          "text": "My own trees are done. Good, the cart's still here."
+        },
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "Press it well, and save me a little."
+        },
+        {
+          "shot": 3,
+          "speaker": 5,
+          "text": "That shift just caught up with me. I'll see the oil tomorrow."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 18,
+      "scene": "D",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 4,
+          "text": "Welcome in. Bring the crates straight to the hopper."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "How long does the whole pressing take?"
+        },
+        {
+          "shot": 3,
+          "speaker": 4,
+          "text": "Two hours, if the stones behave themselves."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 19,
+      "scene": "D",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2,
+        3
+      ],
+      "speakers": [
+        2,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 3,
+          "text": "Tell me I haven't missed the first drops."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "It catches the back of my throat. That's the good kind."
+        },
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "Worth every one of those nets."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    }
+  ]
+}

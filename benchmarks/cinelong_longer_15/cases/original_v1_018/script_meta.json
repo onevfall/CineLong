@@ -1,0 +1,674 @@
+{
+  "case_id": "original_v1_018",
+  "video_id": 920018,
+  "domain": "travel_vlog",
+  "premise": "On one midwinter day, a young vlogger rides a small mountain railway up and down a snowy valley on a day pass, and the people he meets in the morning turn up again before the last train.",
+  "n_chunks": 20,
+  "style_sentence": "The video is realistic, in crisp wintry color with clean, bright contrast.",
+  "subjects": [
+    {
+      "k": 1,
+      "definition": "A young man with light golden skin, short spiky black hair and thin wire glasses, wearing a red down jacket and a gray wool scarf.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 2,
+      "definition": "A young woman with deep brown skin and short curly black hair, wearing a cobalt-blue puffer coat and charcoal snow trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 3,
+      "definition": "An older woman with fair skin and a wavy gray chin-length bob, wearing a dark green wool uniform jacket with brass buttons and a white collar.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 4,
+      "definition": "An elderly man with tan wrinkled skin, a thick gray mustache and bushy eyebrows, wearing a patched brown sheepskin vest over a red flannel shirt.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 5,
+      "definition": "A middle-aged woman with ruddy cheeks and a long blond braid, wearing a mustard-yellow softshell jacket and black ski trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 6,
+      "definition": "A heavyset middle-aged man with dark brown skin, a shaved head and a short black beard, wearing a canvas apron over a cream fisherman sweater.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    }
+  ],
+  "locations": [
+    {
+      "scene": "A",
+      "canonical_sentence": "The scene takes place at a small valley railway station with a stone platform and a plain green wooden waiting room with bare walls and a cast-iron stove.",
+      "phrase": "valley railway station",
+      "chunks": [
+        0,
+        8,
+        12,
+        19
+      ]
+    },
+    {
+      "scene": "B",
+      "canonical_sentence": "The scene takes place inside a narrow mountain train carriage with varnished wooden benches, plain wood-paneled walls, brass luggage racks and wide windows.",
+      "phrase": "mountain train carriage",
+      "chunks": [
+        1,
+        6,
+        14,
+        16,
+        18
+      ]
+    },
+    {
+      "scene": "C",
+      "canonical_sentence": "The scene takes place at a tiny forest railway halt with a plain wooden shelter, a stone bench and a chestnut brazier beside the track.",
+      "phrase": "forest railway halt",
+      "chunks": [
+        2,
+        3,
+        15
+      ]
+    },
+    {
+      "scene": "D",
+      "canonical_sentence": "The scene takes place on a short log footbridge with a plain shingle roof over a shallow river, with log railings and a steep bank of larch trees.",
+      "phrase": "log footbridge",
+      "chunks": [
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "scene": "E",
+      "canonical_sentence": "The scene takes place on the shore of a high mountain lake with a wooden jetty, tall reeds and a boarded-up boathouse.",
+      "phrase": "high mountain lake",
+      "chunks": [
+        4,
+        5,
+        17
+      ]
+    },
+    {
+      "scene": "F",
+      "canonical_sentence": "The scene takes place in a woodcarver's workshop with a wide workbench, curls of pale shavings and shelves of small carved birds.",
+      "phrase": "woodcarver's workshop",
+      "chunks": [
+        7,
+        13
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "scene": "A",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        3
+      ],
+      "speakers": [
+        1,
+        2,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Good morning! One day pass, one little train, all day long."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Tea for the ride. Covered bridge at noon, with sleds!"
+        },
+        {
+          "shot": 3,
+          "speaker": 3,
+          "text": "Doors are closing, up you come, young man!"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 1,
+      "scene": "B",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "The last train down leaves the lake late this afternoon."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "I'll be on it. I'm not walking down in this snow."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 2,
+      "scene": "C",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "I could smell these chestnuts from inside the train."
+        },
+        {
+          "shot": 3,
+          "speaker": 4,
+          "text": "They're hot and just cracked open, come try one!"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 3,
+      "scene": "C",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "Here by the track, every day all winter."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Too hot to touch, but it smells amazing!"
+        },
+        {
+          "shot": 4,
+          "speaker": 4,
+          "text": "Peel it while it's warm, that is the trick."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 4,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "The highest stop, and the lake is frozen solid!"
+        },
+        {
+          "shot": 3,
+          "speaker": 5,
+          "text": "Morning! Come see the view from the jetty."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 5,
+      "scene": "E",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 5,
+          "text": "I'm skiing the whole valley today, top to bottom."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Good luck out there!"
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "I'll film her pushing off."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 6,
+      "scene": "B",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 7,
+      "scene": "F",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Is that a wren? The beak is already perfect."
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "I'll finish one for you by mid-afternoon."
+        },
+        {
+          "shot": 4,
+          "speaker": 1,
+          "text": "My own hand-carved wren? That's a deal."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 8,
+      "scene": "A",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 9,
+      "scene": "D",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "You're late, and the sleds were starting to sulk."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "That station stove simply would not let me leave."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 10,
+      "scene": "D",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        2
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 11,
+      "scene": "D",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "That landing deserves its own slow-motion replay."
+        },
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "The drift was much softer than it looked."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "So, how was the ride up this morning?"
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "The lake up top was frozen and perfectly silent."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 12,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "Late in the day, the frozen lake..."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "...turns the color of warm honey."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Then we ride back up. I have to see that."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 13,
+      "scene": "F",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "Right on time. One wren, sanded smooth and finished."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "It weighs almost nothing. I love the tiny feet."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 14,
+      "scene": "B",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 15,
+      "scene": "C",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 4,
+          "text": "The red jacket again! Back for a second round?"
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Couldn't resist. Meet my friend from down the valley."
+        },
+        {
+          "shot": 3,
+          "speaker": 4,
+          "text": "One for each of you, from the bottom of the pan."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 16,
+      "scene": "B",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "This little wren rides home in my pocket tonight."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Look, the ridges are lighting up one at a time."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 17,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "You were right. It really is honey colored."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "Sleds, chestnuts twice, a wooden wren, and this."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 18,
+      "scene": "B",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        3
+      ],
+      "speakers": [
+        2,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 3,
+          "text": "You made the last train down after all."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Thank you, my knees were turning to ice."
+        },
+        {
+          "shot": 3,
+          "speaker": 3,
+          "text": "The carriage gets cold once the sun drops behind the peaks."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 19,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 5,
+          "text": "I did it, the whole valley on skis!"
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Look what I'm taking home, a hand-carved wren."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "That's the valley in one day. Goodnight from the stove."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    }
+  ]
+}

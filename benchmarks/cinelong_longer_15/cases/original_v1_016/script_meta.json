@@ -1,0 +1,601 @@
+{
+  "case_id": "original_v1_016",
+  "video_id": 920016,
+  "domain": "sports_fitness",
+  "premise": "On a snowy winter day, an on-camera sports commentator stays from before dawn to late evening in an empty indoor sports complex, watching athletes train in turn and learning their skills as they come back in the evening.",
+  "n_chunks": 20,
+  "style_sentence": "The video is realistic, in cool clean color with soft overhead gym lighting and gentle contrast.",
+  "subjects": [
+    {
+      "k": 1,
+      "definition": "A young man with a high-top fade, dark brown skin and a neat mustache, wearing a teal zip-up track jacket over a plain white T-shirt.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": false
+    },
+    {
+      "k": 2,
+      "definition": "An older woman with a short gray bob and thin-framed glasses, wearing a plain lilac polo shirt and black track trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 3,
+      "definition": "A young woman with a high black ponytail and warm brown skin, wearing a plain lime-green long-sleeve top and navy leggings.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 4,
+      "definition": "A middle-aged man with short curly ginger hair, pale skin and a full ginger beard, wearing a plain burgundy T-shirt and gray joggers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 5,
+      "definition": "A middle-aged woman with a sandy-blonde crew cut, tanned skin and broad shoulders, wearing a plain orange sweatshirt and charcoal training shorts.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 6,
+      "definition": "An elderly man with a bald head, bushy white eyebrows and a white goatee, wearing a navy work cardigan over a pale blue shirt.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    }
+  ],
+  "locations": [
+    {
+      "scene": "A",
+      "canonical_sentence": "The scene takes place in a wide sports hall with a pale maple floor, folded wooden bleachers along one wall and a tall padded wall at one end.",
+      "phrase": "wide sports hall",
+      "chunks": [
+        8,
+        9,
+        12,
+        15
+      ]
+    },
+    {
+      "scene": "B",
+      "canonical_sentence": "The scene takes place in a narrow table tennis room with two green tables, low blue dividing barriers and a red rubber floor.",
+      "phrase": "narrow table tennis room",
+      "chunks": [
+        1,
+        2,
+        14,
+        16
+      ]
+    },
+    {
+      "scene": "C",
+      "canonical_sentence": "The scene takes place in a high-ceilinged gymnastics hall with hanging climbing ropes, a sprung blue floor and stacked vaulting boxes.",
+      "phrase": "high-ceilinged gymnastics hall",
+      "chunks": [
+        3,
+        5,
+        6,
+        18
+      ]
+    },
+    {
+      "scene": "D",
+      "canonical_sentence": "The scene takes place in a dance studio with heavy gray curtains on every wall, a sprung oak floor and a wooden barre.",
+      "phrase": "dance studio",
+      "chunks": [
+        4,
+        10,
+        19
+      ]
+    },
+    {
+      "scene": "E",
+      "canonical_sentence": "The scene takes place in the entrance foyer of a sports complex, with tall glass doors, a long wooden bench and potted ferns.",
+      "phrase": "entrance foyer",
+      "chunks": [
+        0,
+        11,
+        17
+      ]
+    },
+    {
+      "scene": "F",
+      "canonical_sentence": "The scene takes place in a small weights room with rubber flooring, a squat rack, rows of iron dumbbells and a wall of cubby shelves.",
+      "phrase": "small weights room",
+      "chunks": [
+        7,
+        13
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "I'll come back tonight and lock up after you."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Today I stop commentating and try every sport in here."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 1,
+      "scene": "B",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Morning! I start every day with two hundred serves."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "It's tackier than I expected, almost sticky."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 2,
+      "scene": "B",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 3,
+      "scene": "C",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "How did you learn to climb without using your legs?"
+        },
+        {
+          "shot": 3,
+          "speaker": 3,
+          "text": "One extra arm-length every week, for three whole years."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 4,
+      "scene": "D",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        3,
+        4
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 5,
+      "scene": "C",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 6,
+      "scene": "C",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 3,
+          "text": "I have to coach somewhere else this afternoon, sadly."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "So I never get my turn on one of these?"
+        },
+        {
+          "shot": 3,
+          "speaker": 3,
+          "text": "Stay late tonight and I'll get you up there."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 7,
+      "scene": "F",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "I run the strength sessions here. We always start light."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "So the hips push back and the spine stays flat?"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 8,
+      "scene": "A",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 9,
+      "scene": "A",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 10,
+      "scene": "D",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        4,
+        5
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 4,
+          "text": "Second session, new steps. Watch my feet first."
+        },
+        {
+          "shot": 4,
+          "speaker": 1,
+          "text": "My feet got the message one beat too late."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 11,
+      "scene": "E",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "It's barely lunchtime and my legs feel like wet sand."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "And look at that, it's snowing sideways out there now."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 12,
+      "scene": "A",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "Whoever tires first stacks the ladders."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 13,
+      "scene": "F",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Why are my legs shaking like this?"
+        },
+        {
+          "shot": 3,
+          "speaker": 5,
+          "text": "They shake because they've lived in a commentator's chair."
+        },
+        {
+          "shot": 4,
+          "speaker": 1,
+          "text": "Fair, but you didn't have to say it."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 14,
+      "scene": "B",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 15,
+      "scene": "A",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 16,
+      "scene": "B",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "Still here this late? Then pick up a paddle."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Backhand only, at a speed I can follow."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "Elbow in front, then brush up and through."
+        },
+        {
+          "shot": 4,
+          "speaker": 1,
+          "text": "Six in a row! That's my best ever."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 17,
+      "scene": "E",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "You can stay until I switch off the last lamps."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Thanks again for unlocking so early this morning."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 18,
+      "scene": "C",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "I promised you a rope, so grab it high."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "My feet are locked, and I'm actually off the ground!"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 19,
+      "scene": "D",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "speakers": [
+        1,
+        4,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 4,
+          "text": "Last thing tonight, we slow everything right down."
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "Mind if a tired old caretaker stretches too?"
+        },
+        {
+          "shot": 4,
+          "speaker": 1,
+          "text": "Every muscle aches, but what a day of lessons. Goodnight."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    }
+  ]
+}

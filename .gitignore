@@ -1,0 +1,27 @@
+# Secrets and environment files
+credentials/
+*.secret
+*.env
+.env
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated outputs and experiment runs
+outputs/
+runs/
+
+# Media and model weight binaries
+*.mp4
+*.mkv
+*.wav
+*.pt
+*.safetensors
+*.bin
+*.ckpt
+*.onnx
+
+# OS metadata
+.DS_Store

@@ -1,0 +1,782 @@
+{
+  "case_id": "original_v1_013",
+  "video_id": 920013,
+  "domain": "interview_podcast",
+  "premise": "Over a blustery spring weekend at a clifftop cottage, a podcast host and her co-host record two episodes about the sea; four visitors drop by between squalls, a gale blows through overnight, and next day they return one by one.",
+  "n_chunks": 20,
+  "style_sentence": "The video is realistic, in fresh coastal color with sea-green and chalk-white hues.",
+  "subjects": [
+    {
+      "k": 1,
+      "definition": "A young woman with a long brown braid over one shoulder and light freckled skin, wearing a coral-pink knit cardigan over a navy striped top.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": false
+    },
+    {
+      "k": 2,
+      "definition": "A middle-aged man with a gray buzz cut and deep brown skin, wearing an olive waxed jacket over a charcoal sweater.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 3,
+      "definition": "An older man with short neat white hair, a trimmed white beard and light skin, wearing a bright red fisherman's sweater and blue canvas trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 4,
+      "definition": "An elderly woman with a short gray perm and light brown skin, wearing a lavender cardigan over a flowered blouse.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 5,
+      "definition": "A young woman with a black pixie cut and dark brown skin, wearing a yellow oilskin coat and teal rubber boots.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 6,
+      "definition": "A middle-aged man with a sandy blond beard and ruddy light skin, wearing a navy fleece jacket with an orange collar.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    }
+  ],
+  "locations": [
+    {
+      "scene": "A",
+      "canonical_sentence": "The scene takes place in a clifftop cottage kitchen with a scrubbed oak table, a blue range cooker and a deep window seat.",
+      "phrase": "cottage kitchen",
+      "chunks": [
+        0,
+        4,
+        7,
+        9,
+        11,
+        12,
+        14
+      ]
+    },
+    {
+      "scene": "B",
+      "canonical_sentence": "The scene takes place on a narrow cliff path edged with sea pinks and gorse, running above a rocky shore.",
+      "phrase": "narrow cliff path",
+      "chunks": [
+        1,
+        13,
+        18
+      ]
+    },
+    {
+      "scene": "C",
+      "canonical_sentence": "The scene takes place in a garden shed workshop with a long trestle table, coils of string and bundles of bamboo canes.",
+      "phrase": "garden shed workshop",
+      "chunks": [
+        2,
+        8,
+        17
+      ]
+    },
+    {
+      "scene": "D",
+      "canonical_sentence": "The scene takes place in a shingle beach cove with tide-worn boulders, a driftwood log and shallow rock pools.",
+      "phrase": "shingle beach cove",
+      "chunks": [
+        3,
+        16
+      ]
+    },
+    {
+      "scene": "E",
+      "canonical_sentence": "The scene takes place on a whitewashed cottage porch with a slate bench, a boot rack and a blue-painted front door.",
+      "phrase": "cottage porch",
+      "chunks": [
+        5,
+        6,
+        10,
+        15
+      ]
+    },
+    {
+      "scene": "F",
+      "canonical_sentence": "The scene takes place in a clifftop meadow of short grass and wildflowers, with a wooden stile and a view of open sea.",
+      "phrase": "clifftop meadow",
+      "chunks": [
+        19
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "scene": "A",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        4
+      ],
+      "speakers": [
+        1,
+        2,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Part one, from a kitchen perched right above the sea."
+        },
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "Bread first, then you can talk all day."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "I'll spend the morning down on the rocks recording waves."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 1,
+      "scene": "B",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Is a wind this strong good news for you?"
+        },
+        {
+          "shot": 3,
+          "speaker": 3,
+          "text": "Wind off open water is steady, and kites love steady."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 2,
+      "scene": "C",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 3,
+          "text": "Cross them a third of the way down."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "That tug didn't shift it at all."
+        },
+        {
+          "shot": 3,
+          "speaker": 3,
+          "text": "I'll bring it back covered when the wind's right."
+        },
+        {
+          "shot": 4,
+          "speaker": 1,
+          "text": "Then I'll keep checking the sky for you."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 3,
+      "scene": "D",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 5,
+          "text": "This one is frosted all the way through."
+        },
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "How long did the sea need to make that?"
+        },
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "Twenty years at least, rolling over and over in the shingle."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 4,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "You really walk the tide line every single dawn?"
+        },
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "Every dawn, before the gulls pick it over."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "What else does the tide leave behind for you?"
+        },
+        {
+          "shot": 4,
+          "speaker": 5,
+          "text": "Rope, old floats, and once a brass door knob."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 5,
+      "scene": "E",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "At lunch those clouds were still miles out to sea."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Hear that hiss out on the water? The squall's arriving."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 6,
+      "scene": "E",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        6
+      ],
+      "speakers": [
+        1,
+        2,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "The rocks gave me two hours of perfect waves."
+        },
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "A gale is due tonight, so bar your shutters early."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Will one bar hold all night?"
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "It's held through every gale so far."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 7,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Before we close, which sea sound is yours?"
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Shingle dragging back after a wave, that long rattle."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Mine is rain whispering across flat water."
+        },
+        {
+          "shot": 4,
+          "speaker": 2,
+          "text": "And that is part one, kettle on."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 8,
+      "scene": "C",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "A brick on every bundle, or they blow away."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "That holds, as long as the hinges do."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 9,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "How old were you when you first saw the sea?"
+        },
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "I was nineteen, stepping off a night bus, and just stared."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "I was small and wanted to know where it stopped."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 10,
+      "scene": "E",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "I left the spare recorder on the driftwood log."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "I'll fetch it before dark."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "I'll prepare the opening for part two."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 11,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Welcome to part two, recorded on a very loud cliff."
+        },
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Part two, and the wind has very strong opinions."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Bring an umbrella, because this episode is extremely damp."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 12,
+      "scene": "A",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "Found it, right where I left it."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "You beat the gale by about five minutes."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "Glad to be on this side of the door."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 13,
+      "scene": "B",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "All that wind, and the gorse never budged."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Hard to believe this sea roared all night."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 14,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 4,
+          "text": "Morning, I've come to check your window latches."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Sixty winters of gales on this cliff?"
+        },
+        {
+          "shot": 3,
+          "speaker": 4,
+          "text": "Sixty-one, and last night was one of the loudest."
+        },
+        {
+          "shot": 4,
+          "speaker": 4,
+          "text": "On the worst nights, I bake bread and never look out."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 15,
+      "scene": "E",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        6
+      ],
+      "speakers": [
+        2,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 6,
+          "text": "Just checking how your roof and shutters fared overnight."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "What's a quiet watch up on the cliff like?"
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "A flask of tea, binoculars, and far too many gulls."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 16,
+      "scene": "D",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 5,
+          "text": "That gale was generous, look at all this."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "My hands can barely hold them all!"
+        },
+        {
+          "shot": 4,
+          "speaker": 5,
+          "text": "Keep them, they'd make a lovely wind chime."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 17,
+      "scene": "C",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "You call that steady? It's swinging all over the place."
+        },
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "Steadier than yours, judging by that knot."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "It sounds better than any intro sting we own."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 18,
+      "scene": "B",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Steady from the sea, and not a single gust."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Then we close part two up in the meadow."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 19,
+      "scene": "F",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        2,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 3,
+          "text": "The wind came right at last!"
+        },
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "Let the line run out slowly."
+        },
+        {
+          "shot": 5,
+          "speaker": 1,
+          "text": "And that's part two, under a red kite."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    }
+  ]
+}

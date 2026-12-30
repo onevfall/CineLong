@@ -1,0 +1,613 @@
+{
+  "case_id": "original_v1_017",
+  "video_id": 920017,
+  "domain": "sports_fitness",
+  "premise": "Over a windy spring weekend at a quiet sandy bay, a paddleboard coach and an older learner train ashore until the second morning's calm dawn, when helpers return for a paddle around a small rocky islet.",
+  "n_chunks": 20,
+  "style_sentence": "The video is realistic, in bright seaside color with salty haze and soft natural contrast.",
+  "subjects": [
+    {
+      "k": 1,
+      "definition": "A young woman with short bleached-blond curls and medium brown skin, wearing a plain sea-green long-sleeve rash top and navy board shorts.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": false
+    },
+    {
+      "k": 2,
+      "definition": "An older man with a gray buzz cut, a round face and ruddy pale skin, wearing a plain maroon fleece pullover and tan cargo shorts.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 3,
+      "definition": "A young woman with a short wavy dark-brown bob and light tan skin, wearing a plain lavender windbreaker and black leggings.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 4,
+      "definition": "A middle-aged man with a thick dark beard, olive skin and tousled black hair, wearing a vivid red waterproof jacket and gray trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 5,
+      "definition": "An elderly woman with a white braided bun and deep brown skin, wearing a faded denim work shirt and a canvas tool apron.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 6,
+      "definition": "A middle-aged woman with a shaved head and freckled pale skin, wearing a plain coral-pink long-sleeve top and loose white trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    }
+  ],
+  "locations": [
+    {
+      "scene": "A",
+      "canonical_sentence": "The scene takes place in a weathered paddle shack with a timber rack of long paddleboards, a sandy floor and a wide open front.",
+      "phrase": "weathered paddle shack",
+      "chunks": [
+        1,
+        7,
+        12,
+        19
+      ]
+    },
+    {
+      "scene": "B",
+      "canonical_sentence": "The scene takes place on a wide sandy beach that curves around a shallow bay, with a line of brown seaweed along the waterline.",
+      "phrase": "wide sandy beach",
+      "chunks": [
+        2,
+        5,
+        8,
+        10,
+        14,
+        16
+      ]
+    },
+    {
+      "scene": "C",
+      "canonical_sentence": "The scene takes place on a steep timber staircase that climbs a grassy dune, with rope handrails on both sides.",
+      "phrase": "timber staircase",
+      "chunks": [
+        3,
+        15
+      ]
+    },
+    {
+      "scene": "D",
+      "canonical_sentence": "The scene takes place on the veranda of a small seaside cottage, with a plank floor, two wicker chairs and a low wooden table.",
+      "phrase": "seaside cottage",
+      "chunks": [
+        4,
+        9,
+        11,
+        13,
+        18
+      ]
+    },
+    {
+      "scene": "E",
+      "canonical_sentence": "The scene takes place on a sheltered concrete slipway beside a stone breakwater, with iron mooring rings and a coiled rope.",
+      "phrase": "concrete slipway",
+      "chunks": [
+        0,
+        6
+      ]
+    },
+    {
+      "scene": "F",
+      "canonical_sentence": "The scene takes place on open bay water beside a small rocky islet with tufts of grass and smooth boulders.",
+      "phrase": "rocky islet",
+      "chunks": [
+        17
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "Wind drops overnight. I'll launch the boat first thing tomorrow."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Then today we keep to the shallows."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 1,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "This wide one forgives a shaky first day."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Handle in the middle, and let the board rest on your hip."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 2,
+      "scene": "B",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        2,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Reach forward, pull back to your knee!"
+        },
+        {
+          "shot": 4,
+          "speaker": 3,
+          "text": "Shift starts soon, but I'm back at first light!"
+        },
+        {
+          "shot": 5,
+          "speaker": 1,
+          "text": "Go on, we'll save you a calm morning."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 3,
+      "scene": "C",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 4,
+      "scene": "D",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 5,
+      "scene": "B",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 6,
+      "scene": "E",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Does this wind ever actually give up out here?"
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "It always fades by evening this time of year."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 7,
+      "scene": "A",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        5
+      ],
+      "speakers": [
+        2,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 5,
+          "text": "Your old fin cracked on a rock, so here's a fresh one."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Snug like this, or should I keep turning?"
+        },
+        {
+          "shot": 3,
+          "speaker": 5,
+          "text": "Stop once it bites. See, it barely moves."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 8,
+      "scene": "B",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 9,
+      "scene": "D",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        6
+      ],
+      "speakers": [
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 6,
+          "text": "I hear somebody spent all day hopping up stairs."
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "After tomorrow's paddle, I'll come back and lead your cooldown."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 10,
+      "scene": "B",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 11,
+      "scene": "D",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Honestly, my stomach flips just looking at those pebbles."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Relax, all your wobbling happened on dry sand."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 12,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Hear that? No wind at all. The bay finally went flat."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 13,
+      "scene": "D",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "I barely slept. I kept listening for the wind."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Keep it simple today, forward strokes first, sweeps after."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "Four strokes a side, then switch, like we planned?"
+        },
+        {
+          "shot": 4,
+          "speaker": 1,
+          "text": "Exactly that. Eyes on the horizon, never your toes."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 14,
+      "scene": "B",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 15,
+      "scene": "C",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 16,
+      "scene": "B",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "I made it! My shift ran long, but I'm here!"
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Perfect timing. Grab your board, let's go!"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 17,
+      "scene": "F",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "Look at this water, absolutely perfect for a first paddle!"
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "We'll round the far side, then head straight in!"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 18,
+      "scene": "D",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2,
+        6
+      ],
+      "speakers": [
+        2,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 6,
+          "text": "Welcome back, paddlers! Find a mat and lie down."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "I still feel the swell under my feet."
+        },
+        {
+          "shot": 4,
+          "speaker": 6,
+          "text": "That fades by lunch. Breathe out long and slow."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 19,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        5
+      ],
+      "speakers": [
+        1,
+        2,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 5,
+          "text": "Well, did my new fin hold up out there?"
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "It held firm the whole way around the islet."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "And he never wobbled once, not even by the boulders."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    }
+  ]
+}

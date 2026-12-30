@@ -1,0 +1,606 @@
+{
+  "case_id": "original_v1_011",
+  "video_id": 920011,
+  "domain": "nature_doc",
+  "premise": "Over two snowbound winter days in a spruce valley, a host follows a red deer herd from a log cabin to a frozen lake and back, helped by a survey volunteer, a ranger, a boathouse keeper and a woodcutter.",
+  "n_chunks": 20,
+  "style_sentence": "The video is realistic, in cold winter color with pale blue tones and soft contrast.",
+  "subjects": [
+    {
+      "k": 1,
+      "definition": "An older man with short gray hair, a clean-shaven face and dark-rimmed rectangular glasses, wearing a charcoal wool coat and a slate-blue knitted scarf.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": false
+    },
+    {
+      "k": 2,
+      "definition": "A middle-aged woman with a low black ponytail and light brown skin, wearing a forest-green parka and gray snow trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 3,
+      "definition": "An elderly woman with short silver curls and pale skin, wearing a cranberry-red knitted sweater and brown corduroy trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 4,
+      "definition": "A young man with shoulder-length dark brown hair and olive skin, wearing a cream fleece-lined jacket and dark blue trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 5,
+      "definition": "A young woman with a short sandy-blond crop and wind-reddened fair skin, wearing an orange quilted vest over a gray thermal top and black trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 6,
+      "definition": "A small herd of red deer with thick gray-brown winter coats and pale rump patches.",
+      "kind": "animal",
+      "speaks": false,
+      "sbr_registered": false
+    }
+  ],
+  "locations": [
+    {
+      "scene": "A",
+      "canonical_sentence": "The scene takes place at a small log cabin with a covered porch, a firewood stack along one wall and a wood stove inside.",
+      "phrase": "small log cabin",
+      "chunks": [
+        0,
+        10,
+        11,
+        14,
+        19
+      ]
+    },
+    {
+      "scene": "B",
+      "canonical_sentence": "The scene takes place on a narrow forest trail winding between tall spruce trees past a fallen trunk.",
+      "phrase": "narrow forest trail",
+      "chunks": [
+        1,
+        2,
+        5,
+        12
+      ]
+    },
+    {
+      "scene": "C",
+      "canonical_sentence": "The scene takes place on the reedy shore of a wide frozen lake, beside a low wooden wildlife hide with a viewing window among dry brown reeds.",
+      "phrase": "frozen lake",
+      "chunks": [
+        6,
+        8,
+        9,
+        15,
+        18
+      ]
+    },
+    {
+      "scene": "D",
+      "canonical_sentence": "The scene takes place inside a lakeside boathouse with a wood stove, hanging oars and a wide door facing the ice.",
+      "phrase": "lakeside boathouse",
+      "chunks": [
+        3,
+        17
+      ]
+    },
+    {
+      "scene": "E",
+      "canonical_sentence": "The scene takes place in a woodcutter's clearing with a chopping block, a lean-to shed and tall stacks of split logs.",
+      "phrase": "woodcutter's clearing",
+      "chunks": [
+        4,
+        16
+      ]
+    },
+    {
+      "scene": "F",
+      "canonical_sentence": "The scene takes place on a rocky ridge lookout with a lone twisted pine above a long forested valley.",
+      "phrase": "rocky ridge lookout",
+      "chunks": [
+        7,
+        13
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 4,
+          "text": "Look how sharp these edges are, still fresh."
+        },
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "I'll check the high pass and meet you at the lake."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "So today we follow these prints and see where the herd goes."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 1,
+      "scene": "B",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Not one flake inside this print, so it's very new."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 2,
+      "scene": "B",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "The lake trail's packed hard and safe now."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Will the shore ice hold my weight?"
+        },
+        {
+          "shot": 4,
+          "speaker": 2,
+          "text": "Stay off the ice by the reeds, it's thin there."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 3,
+      "scene": "D",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "A spring keeps the water open by the reeds all winter."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "So the deer can drink there even in deep frost?"
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 4,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "I only cut trees the storms already brought down."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Any logs to spare?"
+        },
+        {
+          "shot": 3,
+          "speaker": 5,
+          "text": "I'll bring a cartload tomorrow."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 5,
+      "scene": "B",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 6,
+      "scene": "C",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "The tracks run off the pass into these reeds."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Then this hide is where I wait tonight."
+        },
+        {
+          "shot": 4,
+          "speaker": 4,
+          "text": "I'll circle the far shore while there's still light."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 7,
+      "scene": "F",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "The whole lake lies below me, and every track ends there."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 8,
+      "scene": "C",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 9,
+      "scene": "C",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 10,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Three hours in that hide, and my toes went numb."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Still, I'd freeze out there again to watch them drink."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 11,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 12,
+      "scene": "B",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 13,
+      "scene": "F",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Fresh tracks again, all heading down to the lake."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 14,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "I said I'd come, and here's a full cart."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "You pulled all this up the hill by yourself?"
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 15,
+      "scene": "C",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 16,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "Cross every layer so the wind can blow through."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "These will be dry enough to burn by next winter?"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 17,
+      "scene": "D",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 3,
+          "text": "Come in and thaw out by the stove."
+        },
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "Will you help me hang this one back up?"
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "The deer drank at your open water."
+        },
+        {
+          "shot": 4,
+          "speaker": 3,
+          "text": "That patch hasn't iced over once in all my winters."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 18,
+      "scene": "C",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        4,
+        6
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "I spent the night at the far shore hut."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "They're slipping into the trees, one after another."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 19,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "The road out of the valley is clear now."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Good, then I'll head out early tomorrow."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Thanks for sharing two cold, quiet days with me."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    }
+  ]
+}

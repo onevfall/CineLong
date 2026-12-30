@@ -1,0 +1,652 @@
+{
+  "case_id": "original_v1_008",
+  "video_id": 920008,
+  "domain": "drama",
+  "premise": "Over one hot late-summer day from dawn to midnight, an elderly woman moves out of the narrow terraced house where she raised her family into a small ground-floor flat, helped by her son and by neighbors old and new.",
+  "n_chunks": 20,
+  "style_sentence": "The video is realistic, in hazy warm summer color with soft golden contrast.",
+  "subjects": [
+    {
+      "k": 1,
+      "definition": "An elderly woman with warm brown skin and a white braid pinned around her head, wearing a lavender short-sleeved blouse and gray linen trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 2,
+      "definition": "A stocky middle-aged man with brown skin, short black hair and a neat salt-and-pepper beard, wearing a teal polo shirt and khaki cargo shorts.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 3,
+      "definition": "An elderly man with a slight stooped build, pale skin, a neat white mustache and thick glasses, wearing a beige cardigan and brown trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 4,
+      "definition": "A young woman with brown skin, round glasses and long wavy black hair worn loose, wearing a tangerine T-shirt and denim overalls.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 5,
+      "definition": "A young woman with light olive skin, freckles and a short platinum-blond bob, wearing a cherry-red linen shirt and white jeans.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 6,
+      "definition": "A tall, lean, clean-shaven middle-aged man with light tan skin and long black hair in a low ponytail, wearing a rust-orange work shirt.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    }
+  ],
+  "locations": [
+    {
+      "scene": "A",
+      "canonical_sentence": "The scene takes place in the front room of a narrow terraced house with a bay window, faded floral wallpaper and bare floorboards.",
+      "phrase": "narrow terraced house",
+      "chunks": [
+        0,
+        2,
+        4,
+        14
+      ]
+    },
+    {
+      "scene": "B",
+      "canonical_sentence": "The scene takes place on a steep, narrow staircase with a worn red carpet runner and a polished wooden banister.",
+      "phrase": "narrow staircase",
+      "chunks": [
+        3
+      ]
+    },
+    {
+      "scene": "C",
+      "canonical_sentence": "The scene takes place in a small walled back garden with a brick path, a wooden water butt and a low fence to the next garden.",
+      "phrase": "walled back garden",
+      "chunks": [
+        1,
+        13
+      ]
+    },
+    {
+      "scene": "D",
+      "canonical_sentence": "The scene takes place in the living room of a small ground-floor flat with white walls, a glass door to a courtyard and an open kitchenette.",
+      "phrase": "ground-floor flat",
+      "chunks": [
+        5,
+        7,
+        9,
+        10,
+        15,
+        17,
+        18
+      ]
+    },
+    {
+      "scene": "E",
+      "canonical_sentence": "The scene takes place in a small paved courtyard with potted geraniums, a wooden bench and a vine climbing a whitewashed wall.",
+      "phrase": "paved courtyard",
+      "chunks": [
+        6,
+        12,
+        16,
+        19
+      ]
+    },
+    {
+      "scene": "F",
+      "canonical_sentence": "The scene takes place on a quiet riverside path with a slatted bench under plane trees and a low stone embankment wall.",
+      "phrase": "riverside path",
+      "chunks": [
+        8,
+        11
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "At this speed we'll still be packing at midnight."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "These cups all have stories. Your grandfather picked this one."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 1,
+      "scene": "C",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "I came out early to say goodbye."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "I will miss our early tea across this fence."
+        },
+        {
+          "shot": 4,
+          "speaker": 3,
+          "text": "Tonight I'll come and see your new place."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 2,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Come in, and mind the boxes by your feet."
+        },
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "I wanted to check the fit before I move in."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Lift from the left corner, or it sticks halfway."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 3,
+      "scene": "B",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        2,
+        4
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 4,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "I watched these little roses fade for forty summers."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "We should go now, before the worst of the heat."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 5,
+      "scene": "D",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 6,
+      "scene": "E",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        6
+      ],
+      "speakers": [
+        2,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "I live just upstairs. Let me take that end."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "Thank you, my back was about to give up."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 7,
+      "scene": "D",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "This blue cup was the first thing..."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "...your father ever gave me."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "Let me guess. This handle was my fault?"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 8,
+      "scene": "F",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Do you think you'll get lonely out here?"
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "I don't know yet. Ask me in autumn."
+        },
+        {
+          "shot": 4,
+          "speaker": 2,
+          "text": "Fair enough. I'll ask again when the leaves drop."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 9,
+      "scene": "D",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Is it straight now, or still sliding left?"
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "It's straight. The wall is the crooked one."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 10,
+      "scene": "D",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "The rented van has to go back by five."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Go on. I'll manage a few hours alone."
+        },
+        {
+          "shot": 4,
+          "speaker": 2,
+          "text": "I'll bring a hose back for the courtyard."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 11,
+      "scene": "F",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 12,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 13,
+      "scene": "C",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 14,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 5,
+          "text": "Perfect timing. The curtains went up this afternoon."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "That green suits this room better than mine."
+        },
+        {
+          "shot": 4,
+          "speaker": 5,
+          "text": "I'll look after every creaky board in this house."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 15,
+      "scene": "D",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 6,
+          "text": "That curtain rail looked loose earlier. Shall I fix it?"
+        },
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "There. It'll hold now, even if you yank it."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Thank you. Come down for tea one afternoon."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 16,
+      "scene": "E",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "Van's gone back, and this hose reaches every pot."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "I watered them hours ago. They'll think it's raining."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 17,
+      "scene": "D",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 4,
+          "text": "Came straight from my shift. This is for you."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "You carried that great tall thing all the way here?"
+        },
+        {
+          "shot": 3,
+          "speaker": 4,
+          "text": "See? All this white room needed was a warm lamp."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 18,
+      "scene": "D",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        3,
+        4
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "I said I'd come tonight, and I brought rosemary."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "You kept your word. Sit down in the good chair."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 19,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Forty years of that house, moved in one day."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Somehow this little courtyard already feels like mine."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    }
+  ]
+}

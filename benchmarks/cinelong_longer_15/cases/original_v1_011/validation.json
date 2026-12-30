@@ -1,0 +1,551 @@
+{
+  "case_id": "original_v1_011",
+  "validated_utc": "2026-11-10T18:57:40Z",
+  "plan_path": "R/plans/original_v1_011.json",
+  "plan_sha256": "881b8b4ec154d38d9b58e50a7c7673e8c436b41014d8916a6b59bc0cf15035e3",
+  "case_dir": "R/cases/original_v1_011",
+  "chunk_sha256": {
+    "chunk_00.txt": "4cbe70879930f91544b6b49e0a494aa0f09e71252ce973b7fe9d19ec460e05d1",
+    "chunk_01.txt": "5ddac0db050154427939726e47204bfe1918a3b3d5fab75ad9173e3da21a05dc",
+    "chunk_02.txt": "ad62050dcfa3949f4e7ec40034b0d0a86f615838a03b48527ef1e14b383c022d",
+    "chunk_03.txt": "36a1b50cf0813f8c23e7d9a484a53fb19cd4b135179a9774171281f90d69f6d3",
+    "chunk_04.txt": "c736635ed01043070865bb9d59d47a499b1617fd89c2107e77d436e7446fffd1",
+    "chunk_05.txt": "4dbdde355fe0acab4ee7ff519e7e182d926e3bf7cccc05d3197e638f1d5a1282",
+    "chunk_06.txt": "9e1ac3a23f9c0d651f0427920b21a7541f930cbd5f72dd15ebb7db078fff3e81",
+    "chunk_07.txt": "e08ab0391c89d1d7796b0771c82e19840ce7423c847e11d8d6647a534894cf26",
+    "chunk_08.txt": "65bf87ff1c641db8c1caa468a1fc68d9ce4b491aed33799543bc946c9cd9cf97",
+    "chunk_09.txt": "9d4a8243be2deabb1c9c645cd3962678ea272a0b9a37caea36e4f2323f89a119",
+    "chunk_10.txt": "f0bf2cbf9a4f1393794cb8b4db3f92546c4715161c818938dbd6e86e8d7c0947",
+    "chunk_11.txt": "ba4b0c8d41197fa7e10a7e426094167f9eefe4eeb7f97b6ed1808610263e276c",
+    "chunk_12.txt": "fcbfd8c7ec318937a4237ecbd73728f3ae4691aed08e6014830c78162f05dbab",
+    "chunk_13.txt": "5ba08d8782093ec6dfc76d5e2456400697f00842e5e6526494da05aa3e771327",
+    "chunk_14.txt": "8b40acbbef0ef03a076e4d4edfad22e19d6d086ff23511b87e41ef49ad340a42",
+    "chunk_15.txt": "274d94205ecf86600dcf338e66cc51f47bdeb75980d72785c9f33d95bbe61325",
+    "chunk_16.txt": "79290a371101748db609c39977aeef0c9b283cafb5e48d266c4e7c01fc594145",
+    "chunk_17.txt": "491268ab9c4fc5cbc04a52c967ea87405475c079e90d120819f8a082e2da982d",
+    "chunk_18.txt": "564f0148628437c19cb5483185d82fe6c278a46715a2674bd55def69db58cceb",
+    "chunk_19.txt": "8f4cc8cdd8c8ecfc9029371bd11edd3ed7b98bbf69438333c15ae9149d4c019f"
+  },
+  "tools_sha256": {
+    "plan_o70.py": "7e14489cb70c0094c7f2c46b3f3b0ea7c32e5a4ad9161dd702e01bda71472416",
+    "textrules_o70.py": "416ca5bb11ac87bbdcf9868789af7b4170205ca6f345ccfdcde7603c9bfccc66",
+    "concat_o70.py": "eca3f54853cf659e29a66bfa7870235735d8460f7cb8f8256a9777bc7f06aa76",
+    "validate_o70.py": "00d518b794e7e574e96dc49603477f5a1dc44da2c797622b3992dacdc3358d38",
+    "check_plan.py": "b32af9fcdda4833fac67613719b6f078240818ebd08db0781baa750aff8ab752",
+    "validate_case.py": "25c3efa3ee93ba641b40d2214cf6ac50b541b59a999f3da0140dd62f40a35ba1",
+    "derive_registry.py": "06daf8dc510eafa542a799c6d62674f1042fed412b3e6c26eede43437e0498c5",
+    "digest_plans.py": "4dd0e538174b3c0b94dea0b6699862da91b57b3e5648d8a70ccfb5e3b3bd11a5",
+    "assemble.py": "6554ee41546776913071ef498f603649cfbade8a8d3cb8ecbf4de5da6076ccb4",
+    "common_o70.py": "d5921ae46ea9f12c051c5b1f61e4d8e9d0dfb6d442373eb62c6845652eba4155"
+  },
+  "ok": true,
+  "n_errors": 0,
+  "n_warnings": 0,
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "rows": 20,
+    "shots": 60,
+    "dialogue_chunks": 14,
+    "dialogue_lines": 32,
+    "speakers": {
+      "1": 16,
+      "2": 3,
+      "3": 4,
+      "4": 5,
+      "5": 4
+    },
+    "cross_shot_dialogue": null,
+    "ambience_na": [
+      3,
+      14
+    ],
+    "music_na": [
+      2,
+      6,
+      9,
+      12,
+      15
+    ],
+    "scene_sequence": [
+      "A",
+      "B",
+      "B",
+      "D",
+      "E",
+      "B",
+      "C",
+      "F",
+      "C",
+      "C",
+      "A",
+      "A",
+      "B",
+      "F",
+      "A",
+      "C",
+      "E",
+      "D",
+      "C",
+      "A"
+    ],
+    "echo_char_max": 3960,
+    "echo_chars": {
+      "min": 1150,
+      "p50": 1472,
+      "p90": 1674,
+      "max": 1687,
+      "n": 20
+    },
+    "audio_single_shot_chars": {
+      "min": 573,
+      "p50": 781,
+      "p90": 1000,
+      "max": 1086,
+      "n": 60
+    },
+    "shot_words": {
+      "min": 25,
+      "p50": 37,
+      "p90": 48,
+      "max": 59,
+      "n": 60
+    },
+    "per_chunk": [
+      {
+        "index": 0,
+        "scene": "A",
+        "template": "M3",
+        "n_shots": 3,
+        "subjects": [
+          1,
+          4
+        ],
+        "speakers": [
+          1,
+          4
+        ],
+        "dialogue_lines": 3,
+        "shot_words": [
+          51,
+          35,
+          34
+        ],
+        "scene_setting_words": 34,
+        "file_chars": 1690,
+        "echo_chars": 1505
+      },
+      {
+        "index": 1,
+        "scene": "B",
+        "template": "R3",
+        "n_shots": 3,
+        "subjects": [
+          1
+        ],
+        "speakers": [
+          1
+        ],
+        "dialogue_lines": 1,
+        "shot_words": [
+          48,
+          32,
+          34
+        ],
+        "scene_setting_words": 31,
+        "file_chars": 1543,
+        "echo_chars": 1372
+      },
+      {
+        "index": 2,
+        "scene": "B",
+        "template": "D4",
+        "n_shots": 4,
+        "subjects": [
+          1,
+          2
+        ],
+        "speakers": [
+          1,
+          2
+        ],
+        "dialogue_lines": 3,
+        "shot_words": [
+          37,
+          32,
+          28,
+          30
+        ],
+        "scene_setting_words": 31,
+        "file_chars": 1807,
+        "echo_chars": 1597
+      },
+      {
+        "index": 3,
+        "scene": "D",
+        "template": "M3",
+        "n_shots": 3,
+        "subjects": [
+          1,
+          3
+        ],
+        "speakers": [
+          1,
+          3
+        ],
+        "dialogue_lines": 2,
+        "shot_words": [
+          48,
+          37,
+          38
+        ],
+        "scene_setting_words": 33,
+        "file_chars": 1665,
+        "echo_chars": 1471
+      },
+      {
+        "index": 4,
+        "scene": "E",
+        "template": "R3",
+        "n_shots": 3,
+        "subjects": [
+          1,
+          5
+        ],
+        "speakers": [
+          1,
+          5
+        ],
+        "dialogue_lines": 3,
+        "shot_words": [
+          59,
+          33,
+          29
+        ],
+        "scene_setting_words": 31,
+        "file_chars": 1778,
+        "echo_chars": 1581
+      },
+      {
+        "index": 5,
+        "scene": "B",
+        "template": "C3",
+        "n_shots": 3,
+        "subjects": [
+          1,
+          5
+        ],
+        "speakers": [],
+        "dialogue_lines": 0,
+        "shot_words": [
+          37,
+          38,
+          33
+        ],
+        "scene_setting_words": 30,
+        "file_chars": 1638,
+        "echo_chars": 1472
+      },
+      {
+        "index": 6,
+        "scene": "C",
+        "template": "D4",
+        "n_shots": 4,
+        "subjects": [
+          1,
+          4
+        ],
+        "speakers": [
+          1,
+          4
+        ],
+        "dialogue_lines": 3,
+        "shot_words": [
+          39,
+          32,
+          30,
+          30
+        ],
+        "scene_setting_words": 36,
+        "file_chars": 1830,
+        "echo_chars": 1618
+      },
+      {
+        "index": 7,
+        "scene": "F",
+        "template": "R3",
+        "n_shots": 3,
+        "subjects": [
+          1
+        ],
+        "speakers": [
+          1
+        ],
+        "dialogue_lines": 1,
+        "shot_words": [
+          43,
+          39,
+          32
+        ],
+        "scene_setting_words": 30,
+        "file_chars": 1491,
+        "echo_chars": 1322
+      },
+      {
+        "index": 8,
+        "scene": "C",
+        "template": "L2",
+        "n_shots": 2,
+        "subjects": [
+          1,
+          6
+        ],
+        "speakers": [],
+        "dialogue_lines": 0,
+        "shot_words": [
+          55,
+          43
+        ],
+        "scene_setting_words": 41,
+        "file_chars": 1482,
+        "echo_chars": 1331
+      },
+      {
+        "index": 9,
+        "scene": "C",
+        "template": "L2",
+        "n_shots": 2,
+        "subjects": [
+          1,
+          6
+        ],
+        "speakers": [],
+        "dialogue_lines": 0,
+        "shot_words": [
+          40,
+          42
+        ],
+        "scene_setting_words": 38,
+        "file_chars": 1347,
+        "echo_chars": 1192
+      },
+      {
+        "index": 10,
+        "scene": "A",
+        "template": "M3",
+        "n_shots": 3,
+        "subjects": [
+          1
+        ],
+        "speakers": [
+          1
+        ],
+        "dialogue_lines": 2,
+        "shot_words": [
+          35,
+          36,
+          33
+        ],
+        "scene_setting_words": 37,
+        "file_chars": 1495,
+        "echo_chars": 1313
+      },
+      {
+        "index": 11,
+        "scene": "A",
+        "template": "L2",
+        "n_shots": 2,
+        "subjects": [
+          1
+        ],
+        "speakers": [],
+        "dialogue_lines": 0,
+        "shot_words": [
+          41,
+          51
+        ],
+        "scene_setting_words": 34,
+        "file_chars": 1299,
+        "echo_chars": 1150
+      },
+      {
+        "index": 12,
+        "scene": "B",
+        "template": "H5",
+        "n_shots": 5,
+        "subjects": [
+          1,
+          6
+        ],
+        "speakers": [],
+        "dialogue_lines": 0,
+        "shot_words": [
+          38,
+          31,
+          25,
+          31,
+          34
+        ],
+        "scene_setting_words": 29,
+        "file_chars": 1875,
+        "echo_chars": 1687
+      },
+      {
+        "index": 13,
+        "scene": "F",
+        "template": "R3",
+        "n_shots": 3,
+        "subjects": [
+          1
+        ],
+        "speakers": [
+          1
+        ],
+        "dialogue_lines": 1,
+        "shot_words": [
+          40,
+          30,
+          35
+        ],
+        "scene_setting_words": 33,
+        "file_chars": 1504,
+        "echo_chars": 1333
+      },
+      {
+        "index": 14,
+        "scene": "A",
+        "template": "M3",
+        "n_shots": 3,
+        "subjects": [
+          1,
+          5
+        ],
+        "speakers": [
+          1,
+          5
+        ],
+        "dialogue_lines": 2,
+        "shot_words": [
+          40,
+          38,
+          51
+        ],
+        "scene_setting_words": 35,
+        "file_chars": 1710,
+        "echo_chars": 1518
+      },
+      {
+        "index": 15,
+        "scene": "C",
+        "template": "L2",
+        "n_shots": 2,
+        "subjects": [
+          1,
+          6
+        ],
+        "speakers": [],
+        "dialogue_lines": 0,
+        "shot_words": [
+          40,
+          42
+        ],
+        "scene_setting_words": 38,
+        "file_chars": 1324,
+        "echo_chars": 1171
+      },
+      {
+        "index": 16,
+        "scene": "E",
+        "template": "R3",
+        "n_shots": 3,
+        "subjects": [
+          1,
+          5
+        ],
+        "speakers": [
+          1,
+          5
+        ],
+        "dialogue_lines": 2,
+        "shot_words": [
+          46,
+          35,
+          46
+        ],
+        "scene_setting_words": 33,
+        "file_chars": 1818,
+        "echo_chars": 1628
+      },
+      {
+        "index": 17,
+        "scene": "D",
+        "template": "D4",
+        "n_shots": 4,
+        "subjects": [
+          1,
+          3
+        ],
+        "speakers": [
+          1,
+          3
+        ],
+        "dialogue_lines": 4,
+        "shot_words": [
+          41,
+          33,
+          31,
+          25
+        ],
+        "scene_setting_words": 33,
+        "file_chars": 1893,
+        "echo_chars": 1674
+      },
+      {
+        "index": 18,
+        "scene": "C",
+        "template": "R3",
+        "n_shots": 3,
+        "subjects": [
+          1,
+          4,
+          6
+        ],
+        "speakers": [
+          1,
+          4
+        ],
+        "dialogue_lines": 2,
+        "shot_words": [
+          46,
+          34,
+          43
+        ],
+        "scene_setting_words": 36,
+        "file_chars": 1858,
+        "echo_chars": 1670
+      },
+      {
+        "index": 19,
+        "scene": "A",
+        "template": "L2",
+        "n_shots": 2,
+        "subjects": [
+          1,
+          2
+        ],
+        "speakers": [
+          1,
+          2
+        ],
+        "dialogue_lines": 3,
+        "shot_words": [
+          46,
+          45
+        ],
+        "scene_setting_words": 36,
+        "file_chars": 1550,
+        "echo_chars": 1364
+      }
+    ]
+  }
+}

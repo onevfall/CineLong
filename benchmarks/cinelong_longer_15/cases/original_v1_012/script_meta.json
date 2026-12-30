@@ -1,0 +1,765 @@
+{
+  "case_id": "original_v1_012",
+  "video_id": 920012,
+  "domain": "interview_podcast",
+  "premise": "Over two snowbound winter days, a podcast host drives an old camper van to a remote lake lodge, interviewing people who keep things running in the cold, meets his co-host there, and revisits each guest on the way home.",
+  "n_chunks": 20,
+  "style_sentence": "The video is realistic, in crisp cool color with frosty blues and warm interior hues.",
+  "subjects": [
+    {
+      "k": 1,
+      "definition": "An older man with a neat gray beard, light pink skin and black-rimmed glasses, wearing a burgundy shawl-collar wool sweater.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 2,
+      "definition": "A young woman with chin-length wavy black hair and light tan skin, wearing a bright yellow puffer jacket over a gray turtleneck.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 3,
+      "definition": "A middle-aged woman with short spiky gray hair and ruddy cheeks, wearing an orange high-visibility work parka with reflective stripes.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 4,
+      "definition": "An elderly man with a gray flat-top, a thin gray mustache and deep brown skin, wearing a brown-and-cream checked wool shirt.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 5,
+      "definition": "A young man with a black buzz cut, a thin mustache and medium brown skin, wearing a sky-blue insulated overall and a cream scarf.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 6,
+      "definition": "A middle-aged woman with a curly auburn afro and medium-dark brown skin, wearing a forest-green fleece vest over a white thermal top.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    }
+  ],
+  "locations": [
+    {
+      "scene": "A",
+      "canonical_sentence": "The scene takes place inside a parked vintage camper van with a fold-down table, two bench seats and checked curtains.",
+      "phrase": "vintage camper van",
+      "chunks": [
+        0,
+        2,
+        8,
+        11,
+        14,
+        18
+      ]
+    },
+    {
+      "scene": "B",
+      "canonical_sentence": "The scene takes place in a corrugated metal depot with a parked snowplough truck, salt heaps and a wall of shovels.",
+      "phrase": "corrugated metal depot",
+      "chunks": [
+        1,
+        19
+      ]
+    },
+    {
+      "scene": "C",
+      "canonical_sentence": "The scene takes place in a small woodcarving shed with a pot-bellied stove, a chopping block and wooden spoons hanging on nails.",
+      "phrase": "woodcarving shed",
+      "chunks": [
+        3,
+        17
+      ]
+    },
+    {
+      "scene": "D",
+      "canonical_sentence": "The scene takes place on a frozen lake shore with a small red boat shed, a wooden bench and a line of birch poles on the ice.",
+      "phrase": "frozen lake shore",
+      "chunks": [
+        4,
+        16
+      ]
+    },
+    {
+      "scene": "E",
+      "canonical_sentence": "The scene takes place in a log lodge sitting room with a stone fireplace, two deep armchairs and a sheepskin rug.",
+      "phrase": "log lodge sitting room",
+      "chunks": [
+        5,
+        7,
+        9,
+        10,
+        15
+      ]
+    },
+    {
+      "scene": "F",
+      "canonical_sentence": "The scene takes place in a hilltop clearing with a wooden lean-to shelter, a ring of fire stones and tall spruce trees around it.",
+      "phrase": "lean-to shelter",
+      "chunks": [
+        6,
+        12,
+        13
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "First episode, first frost, and the heater is already losing."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "I'm on shift all day, so the first stops are yours."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "I'll drive up after work and meet you at the lodge tonight."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 1,
+      "scene": "B",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Is this the blade that opened my road this morning?"
+        },
+        {
+          "shot": 3,
+          "speaker": 3,
+          "text": "It was, two passes on the forest road before dawn."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 2,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "How do you stay alert while ploughing all night?"
+        },
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "I crack the window and hum with the wipers."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Do the wipers ever hum back at you?"
+        },
+        {
+          "shot": 4,
+          "speaker": 3,
+          "text": "No, and around four that empty road feels lonely."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 3,
+      "scene": "C",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Why do you call winter the best carving season?"
+        },
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "Winter birch holds little sap, so it rarely splits."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Do you carve right through the long nights, then?"
+        },
+        {
+          "shot": 4,
+          "speaker": 4,
+          "text": "Long nights by this stove give me two spoons a day."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 4,
+      "scene": "D",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "How do you decide the ice is thick enough each morning?"
+        },
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "I listen first, because thick ice answers with a low hum."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 5,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "Sit by the fire, your ears are bright red."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "That smells of barley and something smoky."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 6,
+      "scene": "F",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "On clear winter nights, this sky often turns green."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Green? I'd stand here all night for that."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 7,
+      "scene": "E",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "What are the dark months like, alone up here?"
+        },
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "Quiet, mostly, until the wood box runs empty."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Has the snow ever shut you in completely?"
+        },
+        {
+          "shot": 4,
+          "speaker": 6,
+          "text": "One whole week, and I baked bread every single day."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 8,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Five hours behind the wheel today, and every mile was white."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Out here, tea goes cold before I finish a sentence."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 9,
+      "scene": "E",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        6
+      ],
+      "speakers": [
+        1,
+        2,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "That last climb nearly beat my little car."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "You made it, right before the snow got heavier."
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "Warm up here, I'm heading back to my own cabin."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 10,
+      "scene": "E",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "The coldest I ever slept was..."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "...in a hammock between two frozen pines."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "A hayloft, and the cows had the warm end."
+        },
+        {
+          "shot": 4,
+          "speaker": 2,
+          "text": "So by your standards, this armchair is a palace."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 11,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "That's me finished, this bench is my bed tonight."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "I'm too awake to sleep, and it's so still out there."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "I'll carry the recorder up the hill and catch the silence."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 12,
+      "scene": "F",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        2
+      ],
+      "speakers": [
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Listen, there's nothing up here, not even wind."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 13,
+      "scene": "F",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "I saw the green through the curtains."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Good, because I didn't want to watch this alone."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "It moves like slow water up there."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 14,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Coffee soon, if this little stove stays in a good mood."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Should we take the same road home, or find another?"
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "The same one, you've only ever seen it in the dark."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 15,
+      "scene": "E",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        6
+      ],
+      "speakers": [
+        2,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 6,
+          "text": "Morning, the woodpile was buried again overnight."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "What's the first morning after a big snow like here?"
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "So quiet you can hear snow slipping off the roof."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 16,
+      "scene": "D",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "You missed it, the ice boomed and sang all night."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Should we worry about that sound?"
+        },
+        {
+          "shot": 3,
+          "speaker": 5,
+          "text": "No, that's just thick ice stretching."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 17,
+      "scene": "C",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2,
+        4
+      ],
+      "speakers": [
+        2,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 4,
+          "text": "A spare from last night, yours to keep."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "So light, will you show me the first cut?"
+        },
+        {
+          "shot": 4,
+          "speaker": 4,
+          "text": "Follow the grain, and push away from your body."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 18,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "What will you miss most about all this cold?"
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "The squeak of snow under my boots, like tiny complaints."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "I'll miss seeing my breath hang in the morning air."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 19,
+      "scene": "B",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "Back already? Come see the new blade I fitted."
+        },
+        {
+          "shot": 3,
+          "speaker": 3,
+          "text": "Fresh edge, so tonight one pass should do it."
+        },
+        {
+          "shot": 4,
+          "speaker": 1,
+          "text": "That's our whole cold road, thanks for riding along with us."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    }
+  ]
+}

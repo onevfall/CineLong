@@ -1,0 +1,30 @@
+# Core numerical & media utilities
+numpy>=1.24.0
+scipy>=1.11.0
+pillow>=10.0.0
+soundfile>=0.12.1
+opencv-python-headless>=4.8.0
+
+# Track 1: Deterministic GPU/CPU metrics
+scenedetect>=0.6.3
+jiwer>=3.0.4
+torch>=2.1.0
+torchaudio>=2.1.0
+transformers>=4.44.0
+safetensors>=0.4.3
+onnxruntime>=1.17.0
+python_speech_features>=0.6
+
+# Track 2: Optional word-timestamp ASR backend for cut-off word rate
+# faster-whisper>=1.0.3
+
+# Track 3: InsightFace largest-face frame selection (CPU)
+insightface>=0.7.3
+
+# Track 4: VBench runtime deps (official VBench itself installed externally via eval/track4_vbench/install_vbench.sh)
+torchvision>=0.16.0
+timm>=0.9.12
+pyiqa>=0.1.12
+decord>=0.6.0
+ftfy>=6.1.1
+openai-clip>=1.0.1

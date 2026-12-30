@@ -1,0 +1,631 @@
+{
+  "case_id": "original_v1_010",
+  "video_id": 920010,
+  "domain": "nature_doc",
+  "premise": "Over one long summer day from first light to evening, a host crosses a high valley from a stone hut to a glacier and back, meeting a hut keeper, a herder, a photographer and a botanist who rejoin him later.",
+  "n_chunks": 20,
+  "style_sentence": "The video is realistic, in crisp alpine color with cool blue and green hues and clear contrast.",
+  "subjects": [
+    {
+      "k": 1,
+      "definition": "A young man with short wavy brown hair, light stubble and fair skin, wearing a cobalt-blue fleece jacket and gray hiking trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 2,
+      "definition": "An older woman with a long gray braid and weathered tan skin, wearing a dark green wool cardigan over a red checked shirt.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 3,
+      "definition": "A middle-aged woman with dark-brown hair in a short ponytail, a round face and light tan skin, wearing a white canvas apron over a sky-blue work shirt.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 4,
+      "definition": "A young woman with a straight blond bob and rosy cheeks, wearing a lilac softshell jacket and black hiking trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 5,
+      "definition": "A middle-aged man with a bald head, a short gray beard, round glasses and light olive skin, wearing a burnt-orange windbreaker and khaki shorts.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 6,
+      "definition": "A colony of plump gray-brown marmots with short tails and pale muzzles.",
+      "kind": "animal",
+      "speaks": false,
+      "sbr_registered": false
+    }
+  ],
+  "locations": [
+    {
+      "scene": "A",
+      "canonical_sentence": "The scene takes place at a stone mountain hut with a slate roof, green shutters and a wooden terrace of long benches.",
+      "phrase": "stone mountain hut",
+      "chunks": [
+        0,
+        12,
+        18,
+        19
+      ]
+    },
+    {
+      "scene": "B",
+      "canonical_sentence": "The scene takes place on the pebbled shore of a round glacial tarn ringed by low boulders and grassy slopes.",
+      "phrase": "glacial tarn",
+      "chunks": [
+        3,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "scene": "C",
+      "canonical_sentence": "The scene takes place inside a low stone dairy hut with a copper cheese kettle, wooden shelves and an earthen floor.",
+      "phrase": "stone dairy hut",
+      "chunks": [
+        2
+      ]
+    },
+    {
+      "scene": "D",
+      "canonical_sentence": "The scene takes place in a sloping field of lichen-covered boulders between patches of short alpine grass.",
+      "phrase": "lichen-covered boulders",
+      "chunks": [
+        4,
+        10,
+        11
+      ]
+    },
+    {
+      "scene": "E",
+      "canonical_sentence": "The scene takes place at a narrow plank footbridge over a fast glacial stream in a rocky gorge.",
+      "phrase": "plank footbridge",
+      "chunks": [
+        1,
+        9,
+        13,
+        14
+      ]
+    },
+    {
+      "scene": "F",
+      "canonical_sentence": "The scene takes place on a gray moraine crest facing the cracked blue snout of a glacier.",
+      "phrase": "moraine crest",
+      "chunks": [
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "Stay close beside the stream as you climb."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "If the clouds pile up, come straight back here."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Today we follow this valley right up to the ice."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 1,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 2,
+      "scene": "C",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        3,
+        5
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 3,
+          "text": "Come in, the curd is just starting to set."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "It smells of hay and fresh butter in here."
+        },
+        {
+          "shot": 3,
+          "speaker": 3,
+          "text": "Taste it now, while it's still warm."
+        },
+        {
+          "shot": 4,
+          "speaker": 3,
+          "text": "I'll bring a cheese to the mountain hut tonight."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 3,
+      "scene": "B",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        4,
+        5
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "I'll shoot the glacier from the col this afternoon."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Pack something warm, it gets cold up there."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 4,
+      "scene": "D",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        5,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 5,
+      "scene": "F",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 5,
+          "text": "Wherever the glacier pulls back..."
+        },
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "...these pink cushions are the first to arrive."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "So the first settlers here are flowers smaller than my thumbnail."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 6,
+      "scene": "F",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 7,
+      "scene": "F",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 5,
+          "text": "I'll follow that stream down and survey the flowers."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Where should we meet once you're finished down there?"
+        },
+        {
+          "shot": 3,
+          "speaker": 5,
+          "text": "Meet me at the tarn late this afternoon."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 8,
+      "scene": "F",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "This whole valley floor was once under that ice."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Now it shrinks a little further back every summer."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 9,
+      "scene": "E",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 10,
+      "scene": "D",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 11,
+      "scene": "D",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Hear how sharply the marmots are calling now?"
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "I've heard they call like this before rain."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 12,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "Good, you came straight back!"
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Those clouds were rolling in right behind me."
+        },
+        {
+          "shot": 4,
+          "speaker": 2,
+          "text": "It'll pass quickly, you'll still reach the tarn."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 13,
+      "scene": "E",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 14,
+      "scene": "E",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Ten minutes of hail, and already it's moving on."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "There's the blue sky again, so on to the tarn."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 15,
+      "scene": "B",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "This morning a breeze kept ruffling the whole surface."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Now look, every peak is standing on its head."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 16,
+      "scene": "B",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 5,
+          "text": "Come and see what I found on the way down!"
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "What have you got hiding in the grass?"
+        },
+        {
+          "shot": 3,
+          "speaker": 5,
+          "text": "Dozens like this one were flowering beside the stream."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 17,
+      "scene": "B",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        4,
+        5
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "The glacier light was worth every step of that climb."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "You're shivering, let's get you somewhere warm."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 18,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2,
+        4
+      ],
+      "speakers": [
+        2,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "Just in time for supper, and you brought company!"
+        },
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "Could I borrow your warmest blanket, please?"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 19,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        3
+      ],
+      "speakers": [
+        1,
+        2,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 3,
+          "text": "Here's the cheese I promised, straight off my shelf."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "I've saved the good plates for exactly this."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Glacier at noon, hail by afternoon, and cheese at sunset."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    }
+  ]
+}

@@ -1,0 +1,656 @@
+{
+  "case_id": "original_v1_019",
+  "video_id": 920019,
+  "domain": "travel_vlog",
+  "premise": "Over two late-summer days, an older vlogger and his adult daughter cycle a quiet river valley from a riverside campsite and keep their promises to help a wheelwright raise a new cart wheel and a miller restart his water wheel.",
+  "n_chunks": 20,
+  "style_sentence": "The video is realistic, in warm golden summer color with a gentle hazy glow.",
+  "subjects": [
+    {
+      "k": 1,
+      "definition": "An older man with weathered tan skin, a neatly trimmed gray beard and short white hair, wearing a faded sky-blue polo shirt and olive cycling shorts.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": false
+    },
+    {
+      "k": 2,
+      "definition": "A young woman with tan skin and a long dark-brown ponytail, wearing a plain mustard-yellow T-shirt and charcoal cycling shorts.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 3,
+      "definition": "A middle-aged woman with tan skin and a long silver ponytail, wearing a maroon short-sleeved work shirt and tan canvas trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 4,
+      "definition": "An elderly man with pale sunburned skin, a bald head and a long white beard, wearing a faded red undershirt and brown leather braces over gray trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 5,
+      "definition": "A stocky middle-aged man with olive skin and a thick black beard, wearing a white work smock and a blue neckerchief.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 6,
+      "definition": "A young woman with deep brown skin and short twisted locs, wearing a plain violet sleeveless top and gray cycling tights.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    }
+  ],
+  "locations": [
+    {
+      "scene": "A",
+      "canonical_sentence": "The scene takes place at a grassy riverside campsite with a stone fire ring, a wooden picnic table and a tall willow.",
+      "phrase": "riverside campsite",
+      "chunks": [
+        0,
+        7,
+        9,
+        10,
+        13,
+        17,
+        19
+      ]
+    },
+    {
+      "scene": "B",
+      "canonical_sentence": "The scene takes place in a wheelwright's yard with a stone well, a tall wooden wheel stand, a pair of trestles and stacked oak spokes under a lean-to.",
+      "phrase": "wheelwright's yard",
+      "chunks": [
+        1,
+        15
+      ]
+    },
+    {
+      "scene": "C",
+      "canonical_sentence": "The scene takes place on a shingle river beach below a low stone weir, with a leaning alder at the water's edge.",
+      "phrase": "shingle river beach",
+      "chunks": [
+        6,
+        18
+      ]
+    },
+    {
+      "scene": "D",
+      "canonical_sentence": "The scene takes place in a hillside plum orchard with rows of old trees, wooden ladders and stacked fruit crates in long grass.",
+      "phrase": "hillside plum orchard",
+      "chunks": [
+        2,
+        3,
+        11,
+        12
+      ]
+    },
+    {
+      "scene": "E",
+      "canonical_sentence": "The scene takes place beside an old stone watermill with a wooden wheel, a millpond and a flour-dusted loading door.",
+      "phrase": "stone watermill",
+      "chunks": [
+        4,
+        5,
+        16
+      ]
+    },
+    {
+      "scene": "F",
+      "canonical_sentence": "The scene takes place on a pale limestone hilltop with a wooden bench, low juniper bushes and a wide view over the winding valley.",
+      "phrase": "limestone hilltop",
+      "chunks": [
+        8,
+        14
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "scene": "A",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Good morning from the river, our home for two nights!"
+        },
+        {
+          "shot": 3,
+          "speaker": 3,
+          "text": "Welcome in! The flat pitch under the willow is yours."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 1,
+      "scene": "B",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        4
+      ],
+      "speakers": [
+        2,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "Forty years I've been building wheels in this yard."
+        },
+        {
+          "shot": 3,
+          "speaker": 4,
+          "text": "Help me lift it up there tomorrow afternoon?"
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "We'll come back, I promise."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 2,
+      "scene": "D",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 3,
+      "scene": "D",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2,
+        6
+      ],
+      "speakers": [
+        2,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "These are still warm from the sun. Try one."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "That's delicious! Are you riding with anyone?"
+        },
+        {
+          "shot": 4,
+          "speaker": 6,
+          "text": "Just me. I'm riding the whole valley on my own."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 4,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "Pond fills overnight. Tomorrow afternoon, you help start the wheel."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Gladly. I've never started a mill wheel before."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 5,
+      "scene": "E",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "I haven't felt this slow in years, and I love it."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 6,
+      "scene": "C",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "It's freezing! How is it this cold?"
+        },
+        {
+          "shot": 5,
+          "speaker": 2,
+          "text": "My toes have gone completely numb!"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 7,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Hear that clunk? I don't like that sound."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "The chain keeps slipping. I'll walk it to the village."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "I'll get it fixed and sleep at a friend's tonight!"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 8,
+      "scene": "F",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "From up here, the river has turned copper."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Every bend down there is catching the last light."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 9,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Toast on a stick tastes better out here somehow."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "My legs climbed more hills today than in a whole year."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 10,
+      "scene": "A",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 11,
+      "scene": "D",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 12,
+      "scene": "D",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 6,
+          "text": "You again? We keep meeting under these trees!"
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Windfalls are sweetest after a cool night. Help yourself."
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "Is the lane past the top row any good?"
+        },
+        {
+          "shot": 4,
+          "speaker": 1,
+          "text": "Steep at first, then shady all the way down."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 13,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "Chain's fixed! So, what did I miss out here?"
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "The orchard was misty this morning. You'd have loved it."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "Next time, drag me out of bed for it."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 14,
+      "scene": "F",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Yesterday at sunset, I wished my daughter were here."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "The valley looks even bigger than in your sunset video."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 15,
+      "scene": "B",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 4,
+          "text": "My two favorite cyclists, right on time for the heavy part!"
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "We promised yesterday, so put us to work."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 16,
+      "scene": "E",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 5,
+          "text": "Pond's full. Help me heave the sluice lever?"
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "I'm ready! Lean your weight in now!"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 17,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        3
+      ],
+      "speakers": [
+        2,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 3,
+          "text": "Afternoon! Just checking your pegs before the evening breeze."
+        },
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "Every one held firm. You pitched it well."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "Thank you for giving us the best spot here."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 18,
+      "scene": "C",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 19,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 6,
+          "text": "So where are you two riding tomorrow?"
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Nowhere new. Only the places we already love."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Thanks for riding along with us. Goodnight from the fire."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    }
+  ]
+}

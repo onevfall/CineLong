@@ -1,0 +1,1073 @@
+{
+  "case_id": "original_v1_003",
+  "video_id": 920003,
+  "domain": "interview_podcast",
+  "premise": "On one late-summer day at an island water mill, a podcast host and his sound producer record from dawn to sunset; the morning guests leave, a thunder shower passes, and each guest returns to the jetty in the late afternoon.",
+  "n_chunks": 30,
+  "style_sentence": "The video is realistic, in honey-warm natural color with clean, soft contrast.",
+  "subjects": [
+    {
+      "k": 1,
+      "definition": "A middle-aged man with light tan skin, short wavy black hair and a neat black beard, wearing a camel corduroy jacket over a white crew-neck shirt.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": false
+    },
+    {
+      "k": 2,
+      "definition": "A young man with a shaved head, a short red beard and pale freckled skin, wearing a teal zip fleece and gray cargo trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 3,
+      "definition": "An elderly man with a white ponytail, a deeply lined tan face and bushy gray eyebrows, wearing a faded blue denim work jacket.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 4,
+      "definition": "An older woman with curly white hair cut to the chin and light olive skin, wearing a cranberry-red rain jacket over a cream knit sweater.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 5,
+      "definition": "A young man with shoulder-length curly black hair and deep brown skin, wearing a navy padded vest over a rust-orange long-sleeved shirt.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 6,
+      "definition": "A young woman with a sleek chestnut bob, a straight fringe and light brown skin, wearing round tortoiseshell glasses and a moss-green linen smock over brown trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    }
+  ],
+  "locations": [
+    {
+      "scene": "A",
+      "canonical_sentence": "The scene takes place in a timber-beamed mill loft set up for recording, with two microphones on a round oak table and gray quilted panels on the walls.",
+      "phrase": "timber-beamed mill loft",
+      "chunks": [
+        2,
+        6,
+        8,
+        10,
+        13,
+        17,
+        21,
+        25
+      ]
+    },
+    {
+      "scene": "B",
+      "canonical_sentence": "The scene takes place on a gravel towpath beside a slow green river, lined with old willows and a low mossy stone wall.",
+      "phrase": "gravel towpath",
+      "chunks": [
+        4,
+        9,
+        14,
+        15,
+        23
+      ]
+    },
+    {
+      "scene": "C",
+      "canonical_sentence": "The scene takes place in a flagstone mill kitchen with an enamel range, an open dresser of blue plates and a long wooden table.",
+      "phrase": "mill kitchen",
+      "chunks": [
+        0,
+        11,
+        12,
+        18,
+        20
+      ]
+    },
+    {
+      "scene": "D",
+      "canonical_sentence": "The scene takes place on a wooden jetty at the tip of a river island, with a stone fire pit, log benches and iron mooring rings.",
+      "phrase": "wooden jetty",
+      "chunks": [
+        1,
+        7,
+        16,
+        22,
+        26,
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "scene": "E",
+      "canonical_sentence": "The scene takes place on a narrow plank walkway beside a restored wooden water wheel, above a rushing mill race with an iron railing.",
+      "phrase": "plank walkway",
+      "chunks": [
+        3,
+        24
+      ]
+    },
+    {
+      "scene": "F",
+      "canonical_sentence": "The scene takes place in an old apple orchard with a gray wooden picnic table and a canvas hammock strung between two trees.",
+      "phrase": "apple orchard",
+      "chunks": [
+        5,
+        19
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "scene": "C",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Coffee before sunrise? You're spoiling us already."
+        },
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "This one opens the loft, and watch that top step."
+        },
+        {
+          "shot": 3,
+          "speaker": 3,
+          "text": "I've got fences to mend across the river today."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 1,
+      "scene": "D",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        4,
+        5
+      ],
+      "speakers": [
+        1,
+        4,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Toss me the rope and I'll tie you off."
+        },
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "My knees remember every boat I've climbed out of."
+        },
+        {
+          "shot": 3,
+          "speaker": 5,
+          "text": "Three crossings before noon, and I'll fetch you this evening."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 2,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 4,
+          "text": "For thirty years I worked that river lock..."
+        },
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "...by hand, through every season."
+        },
+        {
+          "shot": 4,
+          "speaker": 1,
+          "text": "Did the river ever win an argument with you?"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 3,
+      "scene": "E",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Every morning on this island starts with that sound."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "It's way louder than I expected, honestly."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 4,
+      "scene": "B",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "So which of these trees gives you the best rods?"
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "The thin reddish ones bend without ever cracking."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 5,
+      "scene": "F",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Who first put a willow rod in your hands?"
+        },
+        {
+          "shot": 3,
+          "speaker": 6,
+          "text": "My grandmother taught me during one long, rainy winter."
+        },
+        {
+          "shot": 4,
+          "speaker": 6,
+          "text": "Back to my workshop, but it'll be done by late afternoon."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 6,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Any crackle left, or is that just my throat?"
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "I swear this cable is older than the mill itself."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 7,
+      "scene": "D",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "Back again, and the water's finally flat today."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "What's the hardest crossing you've ever made out here?"
+        },
+        {
+          "shot": 4,
+          "speaker": 5,
+          "text": "Thick fog once, and I steered by the wheel's creak alone."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 8,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "What was your very first paid job?"
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Scrubbing pots in a noodle kitchen past midnight."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Mine was sorting buttons in my uncle's tailoring shop."
+        },
+        {
+          "shot": 4,
+          "speaker": 2,
+          "text": "Buttons all day sounds weirdly peaceful, actually."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 9,
+      "scene": "B",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "Confession time, I never once learned how to whistle."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Start soft, find one note, and hold it."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "Nothing but a hiss, I'm hopeless at this."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 10,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Hear that? We both jump in on the same word."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Let's keep it in, it sounds like real life."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 11,
+      "scene": "C",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "A proper sandwich should be at least this thick."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Any thicker and you'd need a ladder to bite it."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 12,
+      "scene": "C",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 3,
+          "text": "Fences are fixed, and I smell tomatoes."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Was the mill still grinding flour when you were young?"
+        },
+        {
+          "shot": 3,
+          "speaker": 3,
+          "text": "Sacks to the rafters, and flour dust on every eyelash."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 13,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "The sky wants to answer that one first."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Fine, tell me your best and worst picnic."
+        },
+        {
+          "shot": 4,
+          "speaker": 2,
+          "text": "Best was a frozen lake, worst had wasps in the jam."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 14,
+      "scene": "B",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "The firewood on the jetty will soak, I'm grabbing a tarp."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Go, I'll keep the wind on tape."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 15,
+      "scene": "B",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Wet stone and warm dust, that means rain is close."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 16,
+      "scene": "D",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Grab a corner before it gets wet!"
+        },
+        {
+          "shot": 4,
+          "speaker": 1,
+          "text": "Pin your side with a log, quick!"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 17,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "What's the loudest storm you ever slept straight through?"
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Hail on a tin roof, and I woke rested."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Thunder on a night train, I never stirred."
+        },
+        {
+          "shot": 4,
+          "speaker": 2,
+          "text": "Then this rain is basically a lullaby for you."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 18,
+      "scene": "C",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "Cocoa in two minutes, if this old range behaves."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "The drizzle is thinning, and the far bank's back."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "The moment it stops, we head straight outside."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 19,
+      "scene": "F",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "The storm shook all these down, and they're barely bruised."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Let's roast them over a small fire later."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 20,
+      "scene": "C",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "Warm honey always smells like my mother's kitchen."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "For me it's pine tar and wet wool socks."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 21,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Today you're the guest, so why sound work?"
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "I started by fixing old radios at a stall."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "And what kept you at it all these years?"
+        },
+        {
+          "shot": 4,
+          "speaker": 2,
+          "text": "I just never stopped listening, I suppose."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 22,
+      "scene": "D",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Small fire, mostly embers, or the apples will scorch."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "So we light it when we come back down?"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 23,
+      "scene": "B",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "After rain, the river sounds deeper, almost like a drum."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "More of a rumble than a murmur now, yes."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 24,
+      "scene": "E",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Sluice is shut, so the wheel is easing off."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Good work today, old wheel, now get some rest."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 25,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "Bag's packed, but the boom comes to the fire."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "I want the ending short and plain, nothing fancy."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "Just say what the island sounded like today."
+        },
+        {
+          "shot": 4,
+          "speaker": 1,
+          "text": "From first creak to last, this island kept us talking."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 26,
+      "scene": "D",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        6
+      ],
+      "speakers": [
+        1,
+        6
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 6,
+          "text": "Finished, just like I said, and it's for you."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "It's lovely, my recorders will live in this now."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 27,
+      "scene": "D",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2,
+        4
+      ],
+      "speakers": [
+        1,
+        2,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Sit close, the apples are nearly done."
+        },
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "At the lock house, quiet makes the river enormous."
+        },
+        {
+          "shot": 3,
+          "speaker": 2,
+          "text": "Do you ever miss working the lock?"
+        },
+        {
+          "shot": 4,
+          "speaker": 4,
+          "text": "Every evening, right about this time, I miss it."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 28,
+      "scene": "D",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        4,
+        5
+      ],
+      "speakers": [
+        4,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 4,
+          "text": "You're late, I nearly rowed myself across."
+        },
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "The river's high, it fought me every stroke."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 29,
+      "scene": "D",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        2,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Your key, and thank you for lending us the loft."
+        },
+        {
+          "shot": 1,
+          "speaker": 3,
+          "text": "The old mill liked having voices in it again."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "The wheel is resting, and so are we, good night."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    }
+  ]
+}

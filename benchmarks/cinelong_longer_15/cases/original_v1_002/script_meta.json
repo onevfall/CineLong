@@ -1,0 +1,793 @@
+{
+  "case_id": "original_v1_002",
+  "video_id": 920002,
+  "domain": "nature_doc",
+  "premise": "Over three early-spring days on a tidal estuary, a host rides out a storm in a stilt hut and waits for migrating waders, while a warden, a boat pilot, a reed cutter and a salt maker come and go.",
+  "n_chunks": 30,
+  "style_sentence": "The video is realistic, in cool coastal color with soft gray-green tones and gentle contrast.",
+  "subjects": [
+    {
+      "k": 1,
+      "definition": "A middle-aged man with light olive skin, short curly dark hair and a clean-shaven face, wearing a rust-red waxed jacket over a cream knit sweater.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 2,
+      "definition": "An elderly man with thin white hair combed back, a short white beard and weathered pink skin, wearing a moss-green wool coat.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 3,
+      "definition": "A middle-aged woman with a long dark-brown braid and pale freckled skin, wearing a navy work smock and tall olive rubber boots.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 4,
+      "definition": "A young man with a black topknot and light brown skin, wearing a bright yellow oilskin jacket and dark gray trousers.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 5,
+      "definition": "A young woman with short bleached-blond hair and tan skin, wearing a sky-blue linen work shirt and a brown canvas apron.",
+      "kind": "human",
+      "speaks": true,
+      "sbr_registered": true
+    },
+    {
+      "k": 6,
+      "definition": "A flock of slender wading birds with long curved bills, mottled brown backs and pale bellies.",
+      "kind": "animal",
+      "speaks": false,
+      "sbr_registered": false
+    }
+  ],
+  "locations": [
+    {
+      "scene": "A",
+      "canonical_sentence": "The scene takes place at a weathered wooden stilt hut with a narrow ladder and a plank veranda above the salt marsh.",
+      "phrase": "wooden stilt hut",
+      "chunks": [
+        5,
+        8,
+        9,
+        10,
+        14,
+        16,
+        17,
+        20,
+        23
+      ]
+    },
+    {
+      "scene": "B",
+      "canonical_sentence": "The scene takes place on a narrow plank boardwalk winding through a tall reed bed beside a tidal channel.",
+      "phrase": "plank boardwalk",
+      "chunks": [
+        2,
+        11,
+        19,
+        27
+      ]
+    },
+    {
+      "scene": "C",
+      "canonical_sentence": "The scene takes place on wide open mudflats at the estuary mouth, crossed by shallow rippled channels.",
+      "phrase": "open mudflats",
+      "chunks": [
+        7,
+        21
+      ]
+    },
+    {
+      "scene": "D",
+      "canonical_sentence": "The scene takes place at a small timber jetty on a muddy tidal creek, with a mooring post and a short wooden ladder.",
+      "phrase": "timber jetty",
+      "chunks": [
+        0,
+        1,
+        22,
+        28,
+        29
+      ]
+    },
+    {
+      "scene": "E",
+      "canonical_sentence": "The scene takes place among shallow clay salt pans divided by low earth banks, beside an open-fronted timber boiling shed.",
+      "phrase": "clay salt pans",
+      "chunks": [
+        3,
+        4,
+        25,
+        26
+      ]
+    },
+    {
+      "scene": "F",
+      "canonical_sentence": "The scene takes place inside a wooden bird hide with a long viewing slot, perched on a shingle spit above the water.",
+      "phrase": "wooden bird hide",
+      "chunks": [
+        6,
+        12,
+        13,
+        15,
+        18,
+        24
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "index": 0,
+      "scene": "D",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "That hut on stilts is yours, out past the second creek."
+        },
+        {
+          "shot": 2,
+          "speaker": 2,
+          "text": "Those clouds are thickening already. A big storm rolls in tomorrow."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Three days out in that hut, starting this morning."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 1,
+      "scene": "D",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "By water first, then on foot along the marsh paths."
+        },
+        {
+          "shot": 3,
+          "speaker": 4,
+          "text": "Once the storm blows through, I'll come and check on you."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 2,
+      "scene": "B",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "Trimmed last spring, and look how thick it grew."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "So trimming the old stalks actually makes them stronger?"
+        },
+        {
+          "shot": 4,
+          "speaker": 3,
+          "text": "It does. Left uncut, old stalks choke the whole bed."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 3,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "The pans outside only thicken the seawater for me."
+        },
+        {
+          "shot": 3,
+          "speaker": 5,
+          "text": "Then the fire under this pan does the rest."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 4,
+      "scene": "E",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "If rain gets in, a whole week of drying is lost."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Two stones on each corner, or will one hold?"
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 5,
+      "scene": "A",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Small, creaky and perfect. This is home for three days."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 6,
+      "scene": "F",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 7,
+      "scene": "C",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Feel that wind? This storm is arriving well ahead of time."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 8,
+      "scene": "A",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 9,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "These old boards have weathered far worse nights than this."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 10,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 11,
+      "scene": "B",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "The wind pressed these reeds down against the water all night."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 12,
+      "scene": "F",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 13,
+      "scene": "F",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "These birds have flown thousands of miles to rest right here."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 14,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "They've waded in right under the hut to feed."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 15,
+      "scene": "F",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 16,
+      "scene": "A",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 1,
+          "text": "Hear them calling down there? I won't sleep much tonight."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 17,
+      "scene": "A",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        2
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "The hut's still on its legs. How's the ladder?"
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Every rung held, even through that storm."
+        },
+        {
+          "shot": 4,
+          "speaker": 2,
+          "text": "You held up better than my garden fence did."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 18,
+      "scene": "F",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 19,
+      "scene": "B",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 20,
+      "scene": "A",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Last day out here. I'm starting on the flats."
+        }
+      ],
+      "ambience_na": true,
+      "music_na": false
+    },
+    {
+      "index": 21,
+      "scene": "C",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [
+        1
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "I'll stay well back so they can keep feeding."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 22,
+      "scene": "D",
+      "template": "D4",
+      "n_shots": 4,
+      "visible_subjects": [
+        1,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "Promised I'd come. Did the hut keep you dry?"
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "The hut stayed dry, but look at your boat."
+        },
+        {
+          "shot": 4,
+          "speaker": 4,
+          "text": "The tide turns this afternoon, and that's our crossing."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 23,
+      "scene": "A",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 24,
+      "scene": "F",
+      "template": "H5",
+      "n_shots": 5,
+      "visible_subjects": [
+        1,
+        6
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 25,
+      "scene": "E",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [
+        1,
+        5
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 5,
+          "text": "The covers held. Not one drop of rain got in."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "First batch since the storm, and look how white it is."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 26,
+      "scene": "E",
+      "template": "C3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        5
+      ],
+      "speakers": [],
+      "dialogue": [],
+      "ambience_na": false,
+      "music_na": true
+    },
+    {
+      "index": 27,
+      "scene": "B",
+      "template": "L2",
+      "n_shots": 2,
+      "visible_subjects": [
+        1,
+        3
+      ],
+      "speakers": [
+        1,
+        3
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 3,
+          "text": "The storm did half my work for me this year."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Will the flattened ones still send up new shoots?"
+        },
+        {
+          "shot": 2,
+          "speaker": 3,
+          "text": "Give it a month and it greens up."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 28,
+      "scene": "D",
+      "template": "M3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        4
+      ],
+      "speakers": [
+        1,
+        4
+      ],
+      "dialogue": [
+        {
+          "shot": 2,
+          "speaker": 4,
+          "text": "The creek's full now, so we can push off anytime."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "One more minute. I want to remember this light."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    },
+    {
+      "index": 29,
+      "scene": "D",
+      "template": "R3",
+      "n_shots": 3,
+      "visible_subjects": [
+        1,
+        2,
+        4
+      ],
+      "speakers": [
+        1,
+        2
+      ],
+      "dialogue": [
+        {
+          "shot": 1,
+          "speaker": 2,
+          "text": "I walked down to wish you a calm crossing."
+        },
+        {
+          "shot": 2,
+          "speaker": 1,
+          "text": "Your warning on that first morning served me well."
+        },
+        {
+          "shot": 3,
+          "speaker": 1,
+          "text": "Thank you for sharing these three days with me."
+        }
+      ],
+      "ambience_na": false,
+      "music_na": false
+    }
+  ]
+}

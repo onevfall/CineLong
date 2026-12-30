@@ -1,0 +1,48 @@
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+
+Copyright (c) 2026 CineLong Authors.
+
+The CineLong benchmark suites (`cinelong_bench_30` and `cinelong_longer_15`),
+including all prompt CSVs, evaluation manifests, per-case registries, target
+lists, validation metadata, and accompanying benchmark documentation and
+scripts under `benchmarks/`, are licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International Public License
+("CC BY-NC-SA 4.0").
+
+Canonical Legal Code:
+  https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Human-Readable Summary (not a substitute for the license):
+  https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+You are free to:
+  * Share — copy and redistribute the material in any medium or format
+  * Adapt — remix, transform, and build upon the material
+
+Under the following terms:
+  * Attribution — You must give appropriate credit (cite the CineLong paper),
+    provide a link to the license, and indicate if changes were made. You may
+    do so in any reasonable manner, but not in any way that suggests the
+    licensor endorses you or your use.
+  * NonCommercial — You may not use the material for commercial purposes.
+  * ShareAlike — If you remix, transform, or build upon the material, you must
+    distribute your contributions under the same license as the original.
+  * No additional restrictions — You may not apply legal terms or technological
+    measures that legally restrict others from doing anything the license
+    permits.
+
+Notices & Content Scope:
+  * This release distributes text scripts, structured metadata, and evaluation
+    target lists only. No original film/TV video footage, audio recordings,
+    subtitles, portraits, face features, or voice samples are included.
+  * All characters are referenced strictly via generic `<Subject N>` tags
+    without film titles, character names, or actor names.
+  * No warranties are given. The license may not give you all of the
+    permissions necessary for your intended use.
+
+Attribution (BibTeX placeholder — update with published venue metadata):
+  @inproceedings{cinelong2026,
+    title     = {CineLong: Long-Horizon Multi-Shot Audio-Visual Generation with Complementary Memories},
+    author    = {CineLong Authors},
+    year      = {2026}
+  }

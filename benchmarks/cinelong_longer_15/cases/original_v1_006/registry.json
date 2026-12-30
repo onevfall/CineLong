@@ -1,0 +1,1700 @@
+{
+  "case_id": "original_v1_006",
+  "video_id": 920006,
+  "domain": "travel_vlog",
+  "n_chunks": 30,
+  "chunk_seconds": 14.375,
+  "presence": {
+    "1": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "2": [
+      0,
+      17,
+      29
+    ],
+    "3": [
+      1,
+      2,
+      27,
+      29
+    ],
+    "4": [
+      4,
+      25,
+      26
+    ],
+    "5": [
+      3,
+      24
+    ],
+    "6": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ]
+  },
+  "presence_matches_plan": true,
+  "scene_sequence": [
+    "B",
+    "E",
+    "A",
+    "E",
+    "C",
+    "C",
+    "A",
+    "F",
+    "A",
+    "D",
+    "D",
+    "D",
+    "E",
+    "A",
+    "A",
+    "E",
+    "A",
+    "A",
+    "A",
+    "E",
+    "D",
+    "F",
+    "A",
+    "E",
+    "E",
+    "A",
+    "C",
+    "A",
+    "F",
+    "E"
+  ],
+  "subject_returns": [
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 0,
+      "b": 1,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 1,
+      "b": 2,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 2,
+      "b": 3,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 3,
+      "b": 4,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 4,
+      "b": 5,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 5,
+      "b": 6,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 6,
+      "b": 7,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 7,
+      "b": 8,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 8,
+      "b": 9,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2,
+        3
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 9,
+      "b": 10,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 10,
+      "b": 11,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 11,
+      "b": 12,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 12,
+      "b": 13,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        2,
+        3
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 13,
+      "b": 14,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2,
+        4
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 14,
+      "b": 15,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 15,
+      "b": 16,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        3
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 16,
+      "b": 17,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        2,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 17,
+      "b": 18,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 18,
+      "b": 19,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2,
+        3
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 19,
+      "b": 20,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 20,
+      "b": 21,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 21,
+      "b": 22,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        2,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 22,
+      "b": 23,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 23,
+      "b": 24,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        3
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 24,
+      "b": 25,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        2,
+        4
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 25,
+      "b": 26,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 26,
+      "b": 27,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        2,
+        3
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 27,
+      "b": 28,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 1,
+      "kind": "human",
+      "a": 28,
+      "b": 29,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 2,
+      "kind": "human",
+      "a": 0,
+      "b": 17,
+      "gap": 16,
+      "designed": true,
+      "control": false,
+      "sbr_registered": true,
+      "return_shots": [
+        1,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        230.0,
+        244.375
+      ]
+    },
+    {
+      "subject": 2,
+      "kind": "human",
+      "a": 17,
+      "b": 29,
+      "gap": 11,
+      "designed": true,
+      "control": false,
+      "sbr_registered": true,
+      "return_shots": [
+        2
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        158.125,
+        172.5
+      ]
+    },
+    {
+      "subject": 3,
+      "kind": "human",
+      "a": 1,
+      "b": 2,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 3,
+      "kind": "human",
+      "a": 2,
+      "b": 27,
+      "gap": 24,
+      "designed": true,
+      "control": false,
+      "sbr_registered": true,
+      "return_shots": [
+        1,
+        2,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        345.0,
+        359.375
+      ]
+    },
+    {
+      "subject": 3,
+      "kind": "human",
+      "a": 27,
+      "b": 29,
+      "gap": 1,
+      "designed": true,
+      "control": true,
+      "sbr_registered": true,
+      "return_shots": [
+        1,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        14.375,
+        28.75
+      ]
+    },
+    {
+      "subject": 4,
+      "kind": "human",
+      "a": 4,
+      "b": 25,
+      "gap": 20,
+      "designed": true,
+      "control": false,
+      "sbr_registered": true,
+      "return_shots": [
+        1,
+        4
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        287.5,
+        301.875
+      ]
+    },
+    {
+      "subject": 4,
+      "kind": "human",
+      "a": 25,
+      "b": 26,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 5,
+      "kind": "human",
+      "a": 3,
+      "b": 24,
+      "gap": 20,
+      "designed": true,
+      "control": false,
+      "sbr_registered": true,
+      "return_shots": [
+        1,
+        2,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        287.5,
+        301.875
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 6,
+      "b": 7,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 7,
+      "b": 8,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 8,
+      "b": 9,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        3
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 9,
+      "b": 10,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 10,
+      "b": 11,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 11,
+      "b": 12,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 12,
+      "b": 13,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        3
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 13,
+      "b": 14,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        3,
+        4
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 14,
+      "b": 15,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 15,
+      "b": 16,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2,
+        3
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 16,
+      "b": 22,
+      "gap": 5,
+      "designed": true,
+      "control": false,
+      "sbr_registered": true,
+      "return_shots": [
+        1,
+        2,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        71.875,
+        86.25
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 22,
+      "b": 23,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 23,
+      "b": 24,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 24,
+      "b": 25,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        3,
+        4
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 25,
+      "b": 26,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        3
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 26,
+      "b": 27,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        3
+      ],
+      "speaks_in_a": true,
+      "speaks_in_b": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "subject": 6,
+      "kind": "human",
+      "a": 27,
+      "b": 28,
+      "gap": 0,
+      "designed": false,
+      "control": false,
+      "sbr_registered": false,
+      "return_shots": [
+        1,
+        2
+      ],
+      "speaks_in_a": false,
+      "speaks_in_b": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    }
+  ],
+  "location_returns": [
+    {
+      "scene": "A",
+      "phrase": "stone guesthouse kitchen",
+      "a": 2,
+      "b": 6,
+      "gap": 3,
+      "designed": false,
+      "shot1_wide": false,
+      "keyframe_offset_sec": [
+        43.125,
+        57.5
+      ]
+    },
+    {
+      "scene": "A",
+      "phrase": "stone guesthouse kitchen",
+      "a": 6,
+      "b": 8,
+      "gap": 1,
+      "designed": false,
+      "shot1_wide": false,
+      "keyframe_offset_sec": [
+        14.375,
+        28.75
+      ]
+    },
+    {
+      "scene": "A",
+      "phrase": "stone guesthouse kitchen",
+      "a": 8,
+      "b": 13,
+      "gap": 4,
+      "designed": false,
+      "shot1_wide": false,
+      "keyframe_offset_sec": [
+        57.5,
+        71.875
+      ]
+    },
+    {
+      "scene": "A",
+      "phrase": "stone guesthouse kitchen",
+      "a": 13,
+      "b": 14,
+      "gap": 0,
+      "designed": false,
+      "shot1_wide": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "scene": "A",
+      "phrase": "stone guesthouse kitchen",
+      "a": 14,
+      "b": 16,
+      "gap": 1,
+      "designed": false,
+      "shot1_wide": false,
+      "keyframe_offset_sec": [
+        14.375,
+        28.75
+      ]
+    },
+    {
+      "scene": "A",
+      "phrase": "stone guesthouse kitchen",
+      "a": 16,
+      "b": 17,
+      "gap": 0,
+      "designed": false,
+      "shot1_wide": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "scene": "A",
+      "phrase": "stone guesthouse kitchen",
+      "a": 17,
+      "b": 18,
+      "gap": 0,
+      "designed": false,
+      "shot1_wide": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "scene": "A",
+      "phrase": "stone guesthouse kitchen",
+      "a": 18,
+      "b": 22,
+      "gap": 3,
+      "designed": false,
+      "shot1_wide": false,
+      "keyframe_offset_sec": [
+        43.125,
+        57.5
+      ]
+    },
+    {
+      "scene": "A",
+      "phrase": "stone guesthouse kitchen",
+      "a": 22,
+      "b": 25,
+      "gap": 2,
+      "designed": false,
+      "shot1_wide": false,
+      "keyframe_offset_sec": [
+        28.75,
+        43.125
+      ]
+    },
+    {
+      "scene": "A",
+      "phrase": "stone guesthouse kitchen",
+      "a": 25,
+      "b": 27,
+      "gap": 1,
+      "designed": false,
+      "shot1_wide": false,
+      "keyframe_offset_sec": [
+        14.375,
+        28.75
+      ]
+    },
+    {
+      "scene": "C",
+      "phrase": "timber net loft",
+      "a": 4,
+      "b": 5,
+      "gap": 0,
+      "designed": false,
+      "shot1_wide": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "scene": "C",
+      "phrase": "timber net loft",
+      "a": 5,
+      "b": 26,
+      "gap": 20,
+      "designed": true,
+      "shot1_wide": true,
+      "keyframe_offset_sec": [
+        287.5,
+        301.875
+      ]
+    },
+    {
+      "scene": "D",
+      "phrase": "pine-fringed cove",
+      "a": 9,
+      "b": 10,
+      "gap": 0,
+      "designed": false,
+      "shot1_wide": false,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "scene": "D",
+      "phrase": "pine-fringed cove",
+      "a": 10,
+      "b": 11,
+      "gap": 0,
+      "designed": false,
+      "shot1_wide": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "scene": "D",
+      "phrase": "pine-fringed cove",
+      "a": 11,
+      "b": 20,
+      "gap": 8,
+      "designed": true,
+      "shot1_wide": true,
+      "keyframe_offset_sec": [
+        115.0,
+        129.375
+      ]
+    },
+    {
+      "scene": "E",
+      "phrase": "granite landing",
+      "a": 1,
+      "b": 3,
+      "gap": 1,
+      "designed": false,
+      "shot1_wide": true,
+      "keyframe_offset_sec": [
+        14.375,
+        28.75
+      ]
+    },
+    {
+      "scene": "E",
+      "phrase": "granite landing",
+      "a": 3,
+      "b": 12,
+      "gap": 8,
+      "designed": false,
+      "shot1_wide": true,
+      "keyframe_offset_sec": [
+        115.0,
+        129.375
+      ]
+    },
+    {
+      "scene": "E",
+      "phrase": "granite landing",
+      "a": 12,
+      "b": 15,
+      "gap": 2,
+      "designed": false,
+      "shot1_wide": true,
+      "keyframe_offset_sec": [
+        28.75,
+        43.125
+      ]
+    },
+    {
+      "scene": "E",
+      "phrase": "granite landing",
+      "a": 15,
+      "b": 19,
+      "gap": 3,
+      "designed": false,
+      "shot1_wide": true,
+      "keyframe_offset_sec": [
+        43.125,
+        57.5
+      ]
+    },
+    {
+      "scene": "E",
+      "phrase": "granite landing",
+      "a": 19,
+      "b": 23,
+      "gap": 3,
+      "designed": false,
+      "shot1_wide": true,
+      "keyframe_offset_sec": [
+        43.125,
+        57.5
+      ]
+    },
+    {
+      "scene": "E",
+      "phrase": "granite landing",
+      "a": 23,
+      "b": 24,
+      "gap": 0,
+      "designed": false,
+      "shot1_wide": true,
+      "keyframe_offset_sec": [
+        0.0,
+        14.375
+      ]
+    },
+    {
+      "scene": "E",
+      "phrase": "granite landing",
+      "a": 24,
+      "b": 29,
+      "gap": 4,
+      "designed": false,
+      "shot1_wide": true,
+      "keyframe_offset_sec": [
+        57.5,
+        71.875
+      ]
+    },
+    {
+      "scene": "F",
+      "phrase": "heather ridge path",
+      "a": 7,
+      "b": 21,
+      "gap": 13,
+      "designed": true,
+      "shot1_wide": true,
+      "keyframe_offset_sec": [
+        186.875,
+        201.25
+      ]
+    },
+    {
+      "scene": "F",
+      "phrase": "heather ridge path",
+      "a": 21,
+      "b": 28,
+      "gap": 6,
+      "designed": false,
+      "shot1_wide": false,
+      "keyframe_offset_sec": [
+        86.25,
+        100.625
+      ]
+    }
+  ],
+  "voice_returns": [
+    {
+      "subject": 2,
+      "a": 0,
+      "b": 17,
+      "gap": 16,
+      "control": false,
+      "speech_shots_a": [
+        3
+      ],
+      "speech_shots_b": [
+        1,
+        3
+      ],
+      "keyframe_offset_sec": [
+        230.0,
+        244.375
+      ]
+    },
+    {
+      "subject": 2,
+      "a": 17,
+      "b": 29,
+      "gap": 11,
+      "control": false,
+      "speech_shots_a": [
+        1,
+        3
+      ],
+      "speech_shots_b": [
+        2
+      ],
+      "keyframe_offset_sec": [
+        158.125,
+        172.5
+      ]
+    },
+    {
+      "subject": 3,
+      "a": 2,
+      "b": 27,
+      "gap": 24,
+      "control": false,
+      "speech_shots_a": [
+        1,
+        3
+      ],
+      "speech_shots_b": [
+        1
+      ],
+      "keyframe_offset_sec": [
+        345.0,
+        359.375
+      ]
+    },
+    {
+      "subject": 3,
+      "a": 27,
+      "b": 29,
+      "gap": 1,
+      "control": true,
+      "speech_shots_a": [
+        1
+      ],
+      "speech_shots_b": [
+        3
+      ],
+      "keyframe_offset_sec": [
+        14.375,
+        28.75
+      ]
+    },
+    {
+      "subject": 4,
+      "a": 4,
+      "b": 25,
+      "gap": 20,
+      "control": false,
+      "speech_shots_a": [
+        1,
+        4
+      ],
+      "speech_shots_b": [
+        1
+      ],
+      "keyframe_offset_sec": [
+        287.5,
+        301.875
+      ]
+    },
+    {
+      "subject": 5,
+      "a": 3,
+      "b": 24,
+      "gap": 20,
+      "control": false,
+      "speech_shots_a": [
+        3
+      ],
+      "speech_shots_b": [
+        2
+      ],
+      "keyframe_offset_sec": [
+        287.5,
+        301.875
+      ]
+    },
+    {
+      "subject": 6,
+      "a": 16,
+      "b": 22,
+      "gap": 5,
+      "control": false,
+      "speech_shots_a": [
+        1,
+        2
+      ],
+      "speech_shots_b": [
+        1,
+        3
+      ],
+      "keyframe_offset_sec": [
+        71.875,
+        86.25
+      ]
+    }
+  ],
+  "designed_subject_returns_not_found": [],
+  "designed_location_returns_not_found": [],
+  "counts": {
+    "subject_returns": 54,
+    "designed_subject_returns": 7,
+    "designed_subject_returns_gap_ge_11": 5,
+    "control_returns": 1,
+    "location_returns": 24,
+    "designed_location_returns": 3,
+    "designed_location_returns_gap_ge_11": 2,
+    "voice_returns": 7
+  },
+  "plan_sha256": "b989913ad065fc9c1cac96c6532fea49adb3668157a916ca8ea076ccb9df409d",
+  "chunk_sha256": {
+    "chunk_00.txt": "d951644f847159d8c33086fd1879f7112cb7dab220fa3c35dd32f2f814ed0ac4",
+    "chunk_01.txt": "4024febd30a118225d1c1347020633e7b4b1619317ee9306c58483ecb7e35b5f",
+    "chunk_02.txt": "1bd18316f64e8a75b318711b4b2abdd4c34ce0a5625d72eda38ac3de2f36f53b",
+    "chunk_03.txt": "42d31590dc118d56bf88091d7e85c1d9a99a44eb5557984d5f972d037484f826",
+    "chunk_04.txt": "205a176342bf30c84cfc3e85230a62815722592bd6b1770d9c732a8a5a52bf03",
+    "chunk_05.txt": "da5f1f9bc0bb15744c2c575e5e460b217066f0caadc3db43ec5fe0198cae3342",
+    "chunk_06.txt": "e17fa0728f0731af9058ce9345e306b2302770e87a74cab1d788b160c8cbe5ac",
+    "chunk_07.txt": "df1e2d224ca6a644c6f01f8008e091b22e75ac2959223a7d012b29516fade63d",
+    "chunk_08.txt": "34ecd66d87b618d05eec25981de2d9843491fa4faf6174dce1b14df24479e505",
+    "chunk_09.txt": "04a6d3cf243c37170000417dd31ad1e6469f9e06a9db737af535c4b054ccc1fd",
+    "chunk_10.txt": "46d83844a99de463bf7a45149f9a3b0437debeffda68bfcecfa00dbcdfbefba1",
+    "chunk_11.txt": "49746b2f83d696a344a0d78755e965eb8df696f74c297c906a7eca5417d69b83",
+    "chunk_12.txt": "766ebd9b4886b28ce51495f5f90514c1ef08d384dabadad27ceb408b261d4664",
+    "chunk_13.txt": "ae912060f37c1d63a8cfb8f5e560d52af190eb58f107e243c9255075b6506d4b",
+    "chunk_14.txt": "9a691cfd77be4e91ecbf2784a32ccbc9b946f011ed05411773d9f684db245595",
+    "chunk_15.txt": "cd9d3cbba5443238718730f325b60c82d17f7f9c30b8b41ba2d734fcf8fe90da",
+    "chunk_16.txt": "0bb7e0ae27f452808b2d918073a8f52968247427b0d383e75664c7f3716cf110",
+    "chunk_17.txt": "ec53f662fe7c374982dbc7aa4694e42c0fc461d86c04adab0a3ac30a6c2ae788",
+    "chunk_18.txt": "be383a0ba859b412d9774357dd28c6bcf54b2211e4e17ea6fb03a0d85987fe64",
+    "chunk_19.txt": "4034589bfc3ce847f56339e2283c58afc4f1195dde9130115f53cc1e3a0acf9a",
+    "chunk_20.txt": "97518a6dff01cdbb343dc76a34ca3b4fdb8b51ef87fd9a826bd947a4a9b83d31",
+    "chunk_21.txt": "9c66250a715642ef3bc40d4deaf32b479d864d5e2fba5d9c64f5b78d48487d39",
+    "chunk_22.txt": "4f7e89a126f71332291cdaa0054bacfb2a9354b778b706a0c7bef75bb1d85870",
+    "chunk_23.txt": "f3ef75510782c1d57402d3b5418a6d11b2f44516c75ae609ffe5e6cac72b0694",
+    "chunk_24.txt": "c1368685a761c90d7cfe55974d05899b7c596ee8ef9ee8037461a7a15869e46e",
+    "chunk_25.txt": "42996ccc2aed14334f2b478625bb9a56f87536be2c2064c7f4eefebcdb1eb86e",
+    "chunk_26.txt": "98055bace04c15ae6ce27856c3924959d02c85ea5829a27c1bcb784e90ee812c",
+    "chunk_27.txt": "a4b49b22cea3a68fdcf1ebf400bc583fc8e391e96bb08ac2f3a7a2491288768e",
+    "chunk_28.txt": "eff7fcdc5729773eb5d163c5400e2a239060c1f2dc0ecd435c365cfd8eb2b687",
+    "chunk_29.txt": "40a78e031c8a0e57b76cf30d782c402229205a7d55b761fdf03e9f9c90ad5aeb"
+  }
+}
