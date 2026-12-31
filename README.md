@@ -1,6 +1,6 @@
 # CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation
 
-[Paper (arXiv)](https://arxiv.org/abs/TBD) · [Project Page](https://cinelong.github.io/project) · [Hugging Face Weights](https://huggingface.co/onevfall/CineLong)
+[Paper (arXiv)](https://arxiv.org/abs/2612.48799) · [Project Page](https://cinelong.github.io/project) · [Hugging Face Weights](https://huggingface.co/onevfall/CineLong)
 
 ---
 
